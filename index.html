@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BizOps · Leads</title>
+  <meta name="description" content="BizOps leads dashboard — acquisition by source, MQL→SQL funnel, and conversion trend." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a78d6'/%3E%3Ctext x='16' y='22' font-size='18' font-family='sans-serif' font-weight='800' fill='white' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">B</span> BizOps <span class="sub">Leads</span></div>
+    <nav class="nav">
+      <a href="#" data-x="pipeline">Pipeline</a>
+      <a class="active" href="#">Leads</a>
+      <a href="#" data-x="kpi">KPIs</a>
+    </nav>
+    <div class="spacer"></div>
+    <div class="updated" id="updated"></div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h1>Lead Generation</h1>
+      <p>Acquisition volume, channel mix, and the marketing-to-sales conversion funnel. <span style="color:var(--muted)">Demo data.</span></p>
+    </div>
+
+    <section class="grid kpis" id="kpis"></section>
+
+    <section class="grid cards-2">
+      <div class="card">
+        <h3>Leads by source</h3>
+        <p class="hint">New leads acquired per channel this quarter</p>
+        <div class="chart" id="c-source"></div>
+      </div>
+      <div class="card">
+        <h3>Conversion funnel</h3>
+        <p class="hint">Lead → MQL → SQL → Opportunity → Customer</p>
+        <div class="chart" id="c-funnel"></div>
+      </div>
+    </section>
+
+    <section class="grid cards-2" style="margin-top:16px">
+      <div class="card span-2">
+        <h3>New vs. converted leads</h3>
+        <p class="hint">Monthly new leads against those that became opportunities</p>
+        <div class="chart" id="c-trend"></div>
+        <div class="legend" id="l-trend"></div>
+      </div>
+    </section>
+
+    <section class="grid cards-3" style="margin-top:16px">
+      <div class="card">
+        <h3>Lead status</h3>
+        <p class="hint">Current distribution of the open lead pool</p>
+        <div class="chart" id="c-status"></div>
+        <div class="legend" id="l-status"></div>
+      </div>
+      <div class="card span-2">
+        <h3>Channel performance</h3>
+        <p class="hint">Volume, conversion, and cost per acquired lead</p>
+        <div style="overflow-x:auto"><table id="t-channels"></table></div>
+      </div>
+    </section>
+
+    <p class="foot-note">BizOps Leads · demo dataset · generated for deployment preview</p>
+  </main>
+
+  <script src="assets/charts.js"></script>
+  <script src="assets/nav.js"></script>
+  <script>
+  const F = Viz.fmt;
+  document.getElementById("updated").textContent = "Updated " + new Date().toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"});
+
+  // ---------- mock data ----------
+  const sources = [
+    { label: "Organic search", value: 1840 },
+    { label: "Paid search",    value: 1420 },
+    { label: "Referral",       value:  980 },
+    { label: "Social",         value:  760 },
+    { label: "Events",         value:  540 },
+    { label: "Email",          value:  430 },
+  ];
+  const funnelStages = [
+    { label: "Leads",         value: 5970 },
+    { label: "MQL",           value: 2610 },
+    { label: "SQL",           value: 1180 },
+    { label: "Opportunity",   value:  520 },
+    { label: "Customer",      value:  186 },
+  ];
+  const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const newLeads =  [380,410,395,460,505,540,580,560,620,690,660,720];
+  const converted = [42,48,45,55,58,64,70,66,78,86,82,92];
+  const status = [
+    { label: "New",       value: 1420 },
+    { label: "Working",   value: 960 },
+    { label: "Nurture",   value: 640 },
+    { label: "Unqualified", value: 380 },
+  ];
+  const channels = [
+    { name: "Organic search", leads: 1840, cvr: 4.2, cpl: 12,  trend: [120,132,128,141,150,158,168] },
+    { name: "Paid search",    leads: 1420, cvr: 3.1, cpl: 48,  trend: [180,172,168,160,166,158,152] },
+    { name: "Referral",       leads:  980, cvr: 6.8, cpl: 9,   trend: [70,74,79,83,88,92,98] },
+    { name: "Social",         leads:  760, cvr: 2.4, cpl: 31,  trend: [64,66,63,68,71,69,74] },
+    { name: "Events",         leads:  540, cvr: 5.1, cpl: 86,  trend: [30,44,38,52,41,58,49] },
+    { name: "Email",          leads:  430, cvr: 3.7, cpl: 6,   trend: [40,42,45,43,47,49,52] },
+  ];
+
+  // ---------- KPIs ----------
+  const totalLeads = sources.reduce((a,s)=>a+s.value,0);
+  const kpis = [
+    { label: "New leads (QTD)", value: F.compact(totalLeads), delta: +14.2, up: true,  spark: newLeads.slice(-8) },
+    { label: "MQLs",            value: F.compact(2610),       delta: +9.6,  up: true,  spark: [300,320,310,340,360,380,410,435] },
+    { label: "SQLs",            value: F.compact(1180),       delta: +6.1,  up: true,  spark: [130,138,142,150,158,165,172,180] },
+    { label: "Lead→customer",   value: "3.1%",                delta: +0.4,  up: true,  spark: [2.6,2.7,2.8,2.9,2.9,3.0,3.0,3.1] },
+    { label: "Cost per lead",   value: "$27",                 delta: -8.0,  up: true,  spark: [34,33,31,30,29,28,28,27] },
+  ];
+  document.getElementById("kpis").innerHTML = kpis.map((k,i)=>`
+    <div class="card kpi">
+      <span class="label">${k.label}</span>
+      <span class="value">${k.value}</span>
+      <span class="foot"><span class="delta ${k.up?'up':'down'}">${k.up?'▲':'▼'} ${Math.abs(k.delta)}%</span> vs. last qtr</span>
+      <span class="spark" id="sp${i}"></span>
+    </div>`).join("");
+  kpis.forEach((k,i)=>Viz.sparkline(document.getElementById("sp"+i), k.spark, k.up?"--s2":"--s6"));
+
+  // ---------- charts ----------
+  Viz.hBarChart(document.getElementById("c-source"), {
+    rows: sources, format: F.int, colorByIndex: true, metric: "Leads", labelW: 118,
+  });
+  Viz.funnel(document.getElementById("c-funnel"), { stages: funnelStages, format: F.int });
+  Viz.lineChart(document.getElementById("c-trend"), {
+    labels: months,
+    series: [
+      { name: "New leads",       color: "--s1", data: newLeads },
+      { name: "Converted", color: "--s2", data: converted },
+    ],
+    format: F.int, height: 290,
+  });
+  Viz.legend(document.getElementById("l-trend"), [
+    { name: "New leads", color: "--s1" }, { name: "Converted to opportunity", color: "--s2" },
+  ]);
+  Viz.donut(document.getElementById("c-status"), {
+    data: status, format: F.int, centerLabel: { value: F.compact(status.reduce((a,s)=>a+s.value,0)), label: "open leads" },
+  });
+  Viz.legend(document.getElementById("l-status"), status.map((s,i)=>({ name: `${s.label} · ${s.value}`, color: `--s${i+1}` })));
+
+  // ---------- table ----------
+  document.getElementById("t-channels").innerHTML = `
+    <thead><tr><th>Channel</th><th class="num">Leads</th><th class="num">CVR</th><th class="num">Cost/lead</th><th>7-mo trend</th></tr></thead>
+    <tbody>${channels.map((c,i)=>`
+      <tr>
+        <td><span class="pill"><span class="dot" style="background:${Viz.seriesColor(i)}"></span>${c.name}</span></td>
+        <td class="num">${F.int(c.leads)}</td>
+        <td class="num">${c.cvr.toFixed(1)}%</td>
+        <td class="num">$${c.cpl}</td>
+        <td><span class="spark" id="ts${i}"></span></td>
+      </tr>`).join("")}
+    </tbody>`;
+  channels.forEach((c,i)=>Viz.sparkline(document.getElementById("ts"+i), c.trend, "--s1"));
+  </script>
+</body>
+</html>
