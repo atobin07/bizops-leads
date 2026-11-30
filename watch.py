@@ -217,6 +217,7 @@ SOURCES = {
 }
 # Breaking-news priority: these get a louder alert.
 HOT_WORDS = re.compile(r"\b(launch|introduc|new model|opus|sonnet|haiku|fable|mythos|available|"
+                       r"skill|connector|MCP|plugin|agent|memory|cowork|"
                        r"deprecat|retir|pricing|price|beta|general availability|GA)\b", re.I)
 
 

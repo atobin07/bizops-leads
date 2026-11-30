@@ -6,8 +6,8 @@
     python3 daily.py --dry-run    # print the prompt instead of calling Claude
 
 Uses the updates watch.py logged to data/new.jsonl. On a day with no updates it
-picks an older Claude app feature from data/seen.db to explain instead, so
-there is a post every day. Your voice, audience and formats live in voice.md.
+explains the next concept from the list in voice.md instead, so there is a
+post every day. Your voice, audience and formats live in voice.md.
 
 Needs ANTHROPIC_API_KEY (pip install anthropic).
 """
@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sqlite3
 import sys
 from datetime import datetime, timedelta, timezone
@@ -26,15 +27,16 @@ from watch import DB_PATH, DATA, ROOT, clip, fetch, post_json, strip_tags
 MODEL = "claude-opus-5-5"
 CONTENT = ROOT / "content"
 
-SYSTEM = """You write daily posts that help non-technical people get better results from Claude.
-You are the bridge between Anthropic's technical release notes and everyday users.
+SYSTEM = """You write daily posts that explain Claude's most technical features (skills, connectors,
+MCP, Claude Code, agents, memory, context) to smart non-technical people, so they can use
+them to get far better results. You translate technical release notes into plain English.
 
 Rules:
 - Use only facts from the provided updates and from pages you read with web search or
   web fetch. Never invent features, buttons, menus, steps, plans, dates or prices.
   If a detail is unclear, leave it out or point to the help article.
-- Decide which updates actually help an everyday user, following the creator's brief.
-  Most developer-only updates should be skipped.
+- Decide which updates are worth teaching, following the creator's brief. Technical
+  updates are welcome when you can explain what they let a regular person do.
 - Follow the creator's brief exactly for reading level, tone and post format.
 - Output GitHub-flavored Markdown only, in this order:
   1. "## Today's pick" - one sentence on which update(s) you chose and why.
@@ -63,21 +65,28 @@ def recent_updates(hours: int) -> list[dict]:
     return out
 
 
-def pick_spotlight() -> dict | None:
-    """A notable older feature that hasn't been covered yet (for quiet days)."""
+def _featured_db() -> sqlite3.Connection:
     con = sqlite3.connect(DB_PATH)
     con.execute("CREATE TABLE IF NOT EXISTS featured (uid TEXT PRIMARY KEY, day TEXT)")
-    row = con.execute(
-        "SELECT uid, source, title, url, published, summary FROM items "
-        "WHERE source='apps' AND uid NOT IN (SELECT uid FROM featured) "
-        "ORDER BY rowid LIMIT 1 OFFSET "
-        "(ABS(RANDOM()) % MAX(1, (SELECT COUNT(*) FROM items WHERE source='apps') / 3))").fetchone()
-    if not row:
+    return con
+
+
+def pick_topic(brief: str) -> str | None:
+    """Next concept from voice.md's "Concepts to teach on quiet days" not yet covered."""
+    m = re.search(r"^## Concepts to teach on quiet days\s*$(.*?)(?=^## |\Z)", brief, flags=re.M | re.S)
+    if not m:
         return None
-    con.execute("INSERT OR IGNORE INTO featured VALUES (?, ?)",
-                (row[0], datetime.now(timezone.utc).date().isoformat()))
+    topics = [t.strip() for t in re.findall(r"^-\s+(.+)$", m.group(1), flags=re.M)]
+    done = {r[0] for r in _featured_db().execute("SELECT uid FROM featured")}
+    fresh = [t for t in topics if "topic:" + t not in done]
+    return (fresh or topics or [None])[0]  # start over once every topic is covered
+
+
+def mark_covered(topic: str) -> None:
+    con = _featured_db()
+    con.execute("INSERT OR REPLACE INTO featured VALUES (?, ?)",
+                ("topic:" + topic, datetime.now(timezone.utc).date().isoformat()))
     con.commit()
-    return dict(zip(("uid", "source", "title", "url", "published", "summary"), row))
 
 
 def page_context(url: str) -> str:
@@ -88,7 +97,7 @@ def page_context(url: str) -> str:
         return ""
 
 
-def build_prompt(updates: list[dict], spotlight: dict | None, brief: str) -> str:
+def build_prompt(updates: list[dict], topic: str | None, brief: str) -> str:
     today = datetime.now(timezone.utc).strftime("%A, %B %d, %Y")
     parts = [f"Today is {today}.\n\n<creator_brief>\n{brief}\n</creator_brief>\n"]
     if updates:
@@ -105,23 +114,19 @@ def build_prompt(updates: list[dict], spotlight: dict | None, brief: str) -> str
             if text:
                 parts.append(f"<page url=\"{u['url']}\">\n{text}\n</page>")
         parts.append(
-            "\nWrite today's posts. Pick the 1-3 updates that most help an everyday user and "
-            "skip the rest. Read the linked help pages before writing so the steps are right. "
-            "Skip community items unless they confirm or explain an official update.")
-        if spotlight:
+            "\nWrite today's posts. Pick the 1-3 updates that teach the most useful idea, "
+            "following the brief, and skip the rest. Read the linked docs or help pages before "
+            "writing so terms and steps are right. Use community items only to confirm or "
+            "explain an official update.")
+        if topic:
             parts.append(
-                "If none of these updates helps an everyday user, write one post about this "
-                "existing feature instead, and say so in Today's pick:\n"
-                f"<backup_feature>\ntitle: {spotlight['title']}\nurl: {spotlight['url']}\n"
-                f"date: {spotlight['published']}\ndetails: {spotlight['summary']}\n</backup_feature>")
+                "If none of these updates is worth a post under the brief, explain this concept "
+                f"from scratch instead, and start Today's pick with \"Concept post:\":\n<concept>{topic}</concept>")
     else:
         parts.append(
-            "There were no new updates in the last day, so write one post about this existing "
-            "feature, which many people still don't know about. Read its help page first so "
-            "the steps are right.\n"
-            f"<feature source=\"{spotlight['source']}\">\ntitle: {spotlight['title']}\n"
-            f"url: {spotlight['url']}\ndate: {spotlight['published']}\n"
-            f"details: {spotlight['summary']}\n</feature>")
+            "There were no new updates in the last day, so write one post that explains this "
+            "concept from scratch, following the brief. Read the official docs first so the "
+            f"terms and steps are right.\n<concept>{topic}</concept>")
     return "\n".join(parts)
 
 
@@ -163,13 +168,13 @@ def main() -> int:
     args = ap.parse_args()
 
     updates = recent_updates(args.hours)
-    spotlight = pick_spotlight()
-    if not updates and not spotlight:
+    brief = (ROOT / "voice.md").read_text()
+    topic = pick_topic(brief)
+    if not updates and not topic:
         print("Nothing to write about yet. Run watch.py first.")
         return 0
-    brief = (ROOT / "voice.md").read_text()
-    prompt = build_prompt(updates, spotlight, brief)
-    kind = f"{len(updates)} update(s)" if updates else f"spotlight: {spotlight['title']}"
+    prompt = build_prompt(updates, topic, brief)
+    kind = f"{len(updates)} update(s)" if updates else f"concept: {topic}"
     print(f"Building today's pack from {kind}")
 
     if args.dry_run:
@@ -182,6 +187,8 @@ def main() -> int:
     out = CONTENT / f"{day}.md"
     header = f"# Claude posts for {day}\n\n_Built from {kind}._\n\n"
     out.write_text(header + pack + "\n")
+    if topic and (not updates or "concept post:" in pack.lower()):
+        mark_covered(topic)
     print(f"Wrote {out.relative_to(ROOT)}")
 
     if not args.no_notify:
