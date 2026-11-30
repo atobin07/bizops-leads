@@ -119,12 +119,16 @@ def src_apps() -> list[Item]:
         if not re.search(r"\d{4}", date):
             continue
         body = re.split(r"<h[23][^>]*>", parts[i + 1])[0]
-        # Each feature is usually a bold lead-in or a paragraph.
-        heads = [strip_tags(h) for h in re.findall(r"<(?:b|strong)[^>]*>(.*?)</(?:b|strong)>", body, flags=re.S)]
-        heads = [h for h in heads if len(h) > 3] or [clip(strip_tags(body), 140)]
-        text = clip(strip_tags(body))
-        for h in heads:
-            items.append(Item("apps", h.rstrip(":"), url, date, text, ["claude.ai"]))
+        # A feature title is a paragraph that is entirely bold (no link);
+        # the paragraphs after it, up to the next title, are its description.
+        title_re = r"<p[^>]*>\s*<(?:b|strong)[^>]*>((?:(?!<a\b).)*?)</(?:b|strong)>\s*</p>"
+        chunks = re.split(title_re, body, flags=re.S)
+        for j in range(1, len(chunks) - 1, 2):
+            title = strip_tags(chunks[j]).rstrip(":")
+            desc_html = chunks[j + 1]
+            links = re.findall(r'href="(https://support\.claude\.com[^"]+)"', desc_html)
+            items.append(Item("apps", title, links[0] if links else url, date,
+                              clip(strip_tags(desc_html), 1200), ["claude.ai"]))
     return items
 
 

@@ -1,5 +1,1085 @@
 [
  {
+  "source": "apps",
+  "title": "Project Sharing",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "August 1, 2025",
+  "summary": "Enabled project permissions and sharing for Team and Enterprise plans. See Organization-wide sharing for more information. Note: Refer to our docs for historical release notes. Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Opus 4.1",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "August 5, 2025",
+  "summary": "Claude Opus 4.1 (an incremental update to Opus 4) brings enhanced performance as our most capable model for complex reasoning, analysis, and creative tasks. Read our announcement here: Claude Opus 4.1 . Refer to Models overview for more specific information about Opus 4.1.",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Code Security Reviews",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "August 6, 2025",
+  "summary": "Two new cybersecurity features were added to Claude Code: /security-review command GitHub Actions See Automated Security Reviews in Claude Code .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Ability to search past conversations",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "August 11, 2025",
+  "summary": "Users on Max, Team, Enterprise plans can prompt Claude to search over past chats, allowing finer-grained context continuation and synthesizing across topics. See Searching past chats .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "1M token context window",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "August 12, 2025",
+  "summary": "The 1M token context window for Claude Sonnet 4 is currently in beta for API organizations in usage tier 4, or with custom rate limits. See 1M token context window in our docs for more information.",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Ability to change monthly Team plan billing to annual",
+  "url": "https://support.claude.com/en/articles/12083917-how-to-change-your-team-plan-from-monthly-to-annual-billing",
+  "published": "August 15, 2025",
+  "summary": "Allowing Team plan organizations with monthly billing to upgrade to annual billing. See How to change your Team plan from monthly to annual billing .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Extra usage for Team and Enterprise plans",
+  "url": "https://support.claude.com/en/articles/12005970-extra-usage-for-team-and-enterprise-plans",
+  "published": "August 20, 2025",
+  "summary": "A new setting allows Team and Enterprise plan users to purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit. See Extra Usage for Team and Enterprise Plans .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Premium seats with Claude Code for Team and Enterprise plans",
+  "url": "https://support.claude.com/en/articles/12004354-purchasing-and-managing-seats",
+  "published": "August 20, 2025",
+  "summary": "Introduced a premium seat tier for Team and Enterprise plans offering more usage and access to Claude Code. Refer to the following articles for more information: Purchasing and managing seats Using Claude Code with your Team or Enterprise plan",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Making shared artifacts embeddable",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "August 21, 2025",
+  "summary": "Claude users with free, Pro, or Max plans can generate an embed code for any published artifacts.",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Admin controls for desktop extensions",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "August 21, 2025",
+  "summary": "Allows Team and Enterprise plans to enable/disable public desktop extensions and upload custom extensions. See Admin Controls for Desktop Extensions .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude in Chrome",
+  "url": "https://support.claude.com/en/articles/12012173-getting-started-with-claude-in-chrome",
+  "published": "August 26, 2025",
+  "summary": "An experimental browser extension that allows Claude to read, click, and navigate websites alongside you. See Getting Started with Claude in Chrome .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Code Execution Tool",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "August 27, 2025",
+  "summary": "A new API tool that allows Claude to execute Python code in a secure, sandboxed environment. Refer to our docs for more information: Code execution tool .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Location, maps, and calendar access on Claude for iOS and Android",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "September 3, 2025",
+  "summary": "Claude can now connect with iOS and Android apps to draft calendar events, help you find locations, and manage reminders (iOS only). See updates to the following two articles for more information: Using Claude with iOS Apps Using Claude with Android Apps",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Creating and editing files with Claude",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "September 9, 2025",
+  "summary": "Claude can now create and edit Excel spreadsheets, PowerPoint slide decks, documents, and PDFs directly in the Claude app. Refer to the following two articles for more information: Create and edit files with Claude Create and edit files with Claude to eliminate hours of busy work",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude’s memory on Team plans and incognito chats for free, Pro, Max, and Team plans",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "September 11, 2025",
+  "summary": "Claude can now remember relevant context from your chats and will generate a memory summary. Incognito chats give you a way to exclude conversations from Claude’s memory. Refer to the following new articles for more information: Using Claude’s chat search and memory to build on previous context Importing and exporting your memory from Claude Using incognito chats",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude in Chrome expansion",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "September 16, 2025",
+  "summary": "Claude in Chrome expanded to 10,000 Max plan users with the release of new capabilities: Long-running workflows: Claude in Chrome can handle more complex, multi-step workflows, and continue working even when you switch tabs (as long as Chrome is open). /slash commands: Save your best-working prompts as shortcuts (/slash commands) and reuse these proven workflows instantly without retyping instructions to Claude. Contextual prompt suggestions: Claude in Chrome gives contextual prompt suggestions or helpful tips based on what website you’re on.",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude’s memory on Enterprise plans",
+  "url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context",
+  "published": "September 18, 2025",
+  "summary": "Users on Enterprise plans can leverage memory; Claude can now remember relevant context from your chats and generate a memory summary. Incognito chats give you a way to exclude conversations from Claude’s memory. Refer to the following articles for more information: Using Claude’s chat search and memory to build on previous context Importing and exporting your memory from Claude Using incognito chats",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Creating and editing files with Claude for Pro plans and mobile",
+  "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+  "published": "September 29, 2025",
+  "summary": "Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android. See this updated article for more information: Create and edit files with Claude .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Sonnet 4.5 launch",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "September 29, 2025",
+  "summary": "We released our newest model, Sonnet 4.5. This is the best model in the world for real-world agents, coding, and computer use. Read our blog post here: Claude Sonnet 4.5 .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Haiku 4.5 launch",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "October 15, 2025",
+  "summary": "We released our fastest, most cost-efficient model – Claude Haiku 4.5. Our latest small model matches Sonnet 4’s performance on coding, computer use, and agent tasks.",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude’s memory on Max and Pro plans",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "October 23, 2025",
+  "summary": "Max plan users can now access Claude’s memory capabilities. This feature will roll out to Pro plans gradually over the next two weeks.",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Context window compaction",
+  "url": "https://support.claude.com/en/articles/11647753-understanding-usage-and-length-limits",
+  "published": "November 24, 2025",
+  "summary": "We’ve changed our context window functionality to enable infinite-length conversations (with some exceptions) and significantly reduce length limit errors by summarizing earlier messages when a chat approaches its context limit. Read more here: Understanding Usage and Length Limits .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude for Excel beta release",
+  "url": "https://support.claude.com/en/articles/12650343-claude-in-excel",
+  "published": "November 24, 2025",
+  "summary": "Claude for Excel is now available in beta to all Max, Team, and Enterprise users. We’ve added some additional capabilities, such as support for pivot tables, charts and file uploads, plus a shortcut to quickly open the full Claude app from Excel (ctrl+option+c). We've also made overall improvements to performance, speed, context management, and the general user experience. See Use Claude for Excel .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Opus 4.5 launch",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "November 24, 2025",
+  "summary": "We released our most powerful frontier model to date. Read our blog post for more information: Introducing Claude Opus 4.5 .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude in Chrome updates",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "December 18, 2025",
+  "summary": "Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans. Claude Code integration: Build in your terminal with Claude Code, then test and verify in the browser with the Chrome extension. Claude can read console errors, network requests, and DOM state to help debug issues directly. Control browser actions from Claude Desktop: Start a task in Claude Desktop and let it handle work in the browser without switching windows. Record a workflow: Teach Claude your workflow by recording the steps, and Claude learns to repeat them. Useful for repetitive browser tasks you want to delegate. Console logs: Claude can now read browser console output, helping developers identify and fix errors without switching contexts. Admin controls for Team and Enterprise: Admins can now manage Claude in Chrome at the organization level: Enable or disable the extension org-wide Configure allowlists and blocklists to control which sites Claude can access Manage Claude in Chrome in Admin settings > Browser extension",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Skills for organizations, partners, and the ecosystem",
+  "url": "https://support.claude.com/en/articles/13119606-managing-skills-as-an-admin",
+  "published": "December 18, 2025",
+  "summary": "In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans , a directory of partner-built skills, and an open standard ( Agent Skills ) so skills work across AI platforms.",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "HIPAA-ready Enterprise plans",
+  "url": "https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans",
+  "published": "January 12, 2026",
+  "summary": "We now offer a HIPAA-ready version of Claude that is available for organizations with Enterprise plans that choose to process protected health information (PHI) through Claude. See HIPAA-ready Enterprise plans for more information.",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Health and fitness data on Claude Mobile",
+  "url": "https://support.claude.com/en/articles/11869619-using-claude-with-ios-apps",
+  "published": "January 12, 2026",
+  "summary": "Claude can now read and analyze your health and fitness data on iOS and Android. Ask Claude about your activity patterns, workout trends, sleep quality, and more—Claude will provide insights and visualizations using native charts. Health features are available on Pro and Max plans and currently limited to users in the US. On Android, Health Connect and Android 14 or later are required. See the following articles for more information: Using Claude with iOS Apps Using Claude with Android Apps",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Cowork research preview on Claude Desktop (macOS only) for Max plans",
+  "url": "https://support.claude.com/en/articles/13345190-getting-started-with-cowork",
+  "published": "January 12, 2026",
+  "summary": "Cowork brings Claude Code's agentic capabilities to the Claude desktop app for knowledge work beyond coding. It runs locally on your computer in an isolated VM, enabling direct access to local files and MCP integrations. Refer to this article to learn more: Getting started with Cowork .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Opus 4 and 4.1 deprecated from Claude and Claude Code",
+  "url": "https://support.claude.com/en/articles/12738598-adapting-to-new-model-personas-after-deprecations",
+  "published": "January 16, 2026",
+  "summary": "We’ve removed Claude Opus 4 and 4.1 from the Claude model selector and Claude Code. Refer to this article for further details and recommendations: Adapting to new model personas after deprecations .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Code access added to Team plan Standard seats",
+  "url": "https://support.claude.com/en/articles/12004354-purchasing-and-managing-seats-on-team-plans",
+  "published": "January 16, 2026",
+  "summary": "We’re now including Claude Code access with every Team plan standard seat. Refer to this article for more information: Purchasing and managing seats on Team plans .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Cowork research preview expanded to Pro plans",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "January 16, 2026",
+  "summary": "Cowork is now available to Pro plan users on Claude Desktop (macOS only).",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude for Excel improvements",
+  "url": "https://support.claude.com/en/articles/12650343-using-claude-in-excel",
+  "published": "February 5, 2026",
+  "summary": "We’ve updated Claude for Excel so it uses Opus 4.6 and supports native Excel operations such as pivot table editing and conditional formatting. See our updated article for more information: Using Claude for Excel .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Introducing Claude for PowerPoint",
+  "url": "https://support.claude.com/en/articles/13521390-using-claude-in-powerpoint",
+  "published": "February 5, 2026",
+  "summary": "Claude is now available as an add-in for PowerPoint. Read more here: Use Claude for PowerPoint .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Opus 4.6 launch",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "February 5, 2026",
+  "summary": "We’ve upgraded our smartest model and improved its coding skills. Read our blog post for more information: Introducing Claude Opus 4.6 .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Self-serve Enterprise plans",
+  "url": "https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan",
+  "published": "February 12, 2026",
+  "summary": "Previously, Enterprise plans were only available to customers working with our Sales team. Now, any organization can purchase an Enterprise plan directly on our website with no Sales conversation required. Self-serve Enterprise plans have a single seat type that includes access to Claude, Claude Code, and Cowork. For more information, refer to our blog post or What is the Enterprise plan?",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Analytics API for Enterprise plans",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "February 13, 2026",
+  "summary": "The Enterprise Analytics API provides programmatic access to usage and engagement data for Claude and Claude Code Remote usage within your organization. Data is aggregated per organization, per day, and each endpoint returns a snapshot for a single date that you specify. For more information, see Analytics APIs .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Sonnet 4.6 launch",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "February 17, 2026",
+  "summary": "We launched our most capable Sonnet model yet, with a full upgrade of the model’s skills across coding, computer use, long-context reasoning, agent planning, knowledge work, and design. Sonnet 4.6 also features a 1M token context window in beta. Read our blog post for more information: Introducing Claude Sonnet 4.6 .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Cowork plugins and admin controls",
+  "url": "https://support.claude.com/en/articles/13837433-manage-cowork-plugins-for-your-organization",
+  "published": "February 24, 2026",
+  "summary": "We launched a new plugin marketplace and admin controls for Team and Enterprise plans. For more information, refer to these articles: Manage Cowork plugins for your organization Use plugins in Cowork",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Scheduled tasks in Cowork",
+  "url": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-cowork",
+  "published": "February 25, 2026",
+  "summary": "We introduced the ability to create and schedule both recurring and on-demand tasks in Cowork, as well as a new Customize section in Claude Desktop that groups skills, plugins, and connectors in one place. For more information, see Schedule recurring tasks in Cowork .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Memory for free users",
+  "url": "https://support.claude.com/en/articles/11817273-using-claude-s-chat-search-and-memory-to-build-on-previous-context#h_c1c0b33879",
+  "published": "March 2, 2026",
+  "summary": "Memory from chat history is now available for all Claude users, including free users. For more information, refer to the following articles: Use Claude’s chat search and memory to build on previous context Import and export your memory from Claude",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Work across Excel and PowerPoint",
+  "url": "https://support.claude.com/en/articles/13892150-work-across-apps-with-cowork",
+  "published": "March 11, 2026",
+  "summary": "We’ve improved our Claude for Excel and Claude for PowerPoint add-ins. They can now share the full context of your conversation, so every action Claude takes in one application is informed by everything that’s happened in the other. We also added support for skills in the add-ins, and the ability for Amazon Bedrock, Google Cloud’s Vertex AI, or Microsoft Foundry users to connect to them via an LLM gateway. For more information, refer to the following articles: Work across Excel and PowerPoint Use Claude for Excel and PowerPoint with an LLM gateway",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude creates interactive charts, diagrams and visualizations",
+  "url": "https://support.claude.com/en/articles/13979539-custom-visuals-in-chat",
+  "published": "March 12, 2026",
+  "summary": "Claude can now create custom charts, diagrams and other visualizations in-line in its responses. For more information, see Custom visuals in chat .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Control Cowork from your phone with a persistent thread (research preview for Pro/Max)",
+  "url": "https://support.claude.com/en/articles/13947068-assign-tasks-to-claude-from-anywhere-in-cowork",
+  "published": "March 17, 2026",
+  "summary": "Users on Pro and Max plans can access a persistent agent thread via Claude Desktop or Claude for iOS/Android to manage tasks in Cowork. We're rolling this out to Max plans starting today, and Pro plans over the next two days. For more information, see Assign tasks to Claude from anywhere in Cowork .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Computer use research preview in Cowork and Claude Code + Dispatch improvements",
+  "url": "https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork",
+  "published": "March 23, 2026",
+  "summary": "Users on Pro and Max plans can give Claude access to computer use. Claude can open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required. Claude’s new computer use capability makes Dispatch even more helpful by allowing it to use your computer on your behalf while you’re away. For more information, see Let Claude use your computer in Cowork or our blog post: Put Claude to work on your computer .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Interactive apps in Claude for iOS and Android",
+  "url": "https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude",
+  "published": "March 25, 2026",
+  "summary": "The Claude mobile app can now connect to fully interactive apps. Pull up live charts, sketch diagrams, and build shareable assets, all rendered visually right in your conversation. For more information, see Use interactive connectors in Claude .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Role-based access controls for Enterprise plans",
+  "url": "https://support.claude.com/en/articles/13930458-set-up-role-based-entitlements-on-enterprise-plans",
+  "published": "April 9, 2026",
+  "summary": "Admins can now organize users into groups, manually or via SCIM from your identity provider, and assign each group a custom role defining which Claude capabilities its members can use. Turn Claude Cowork on for specific teams, restrict features by department and adjust as adoption grows. Learn more about setting up role-based permissions , managing group spend limit s , and managing custom roles .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Cowork generally available",
+  "url": "https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans",
+  "published": "April 9, 2026",
+  "summary": "Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app. With this, we’re expanding Claude Cowork with new capabilities: Claude Cowork in the Analytics API. For more information, see Analytics APIs . Usage analytics for Claude Cowork. For more information, see View usage analytics for Team and Enterprise plans . Claude Cowork OpenTelemetry support. For more information, see Monitor Claude Cowork activity with OpenTelemetry .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Opus 4.7 launch",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "April 16, 2026",
+  "summary": "Our latest model, Claude Opus 4.7, is now generally available. Opus 4.7 shows improvements in software engineering and complex, long-running coding tasks, as well as better vision, allowing it to see images in higher resolution. For more information, see our blog post: Introducing Claude Opus 4.7 .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Design by Anthropic Labs",
+  "url": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
+  "published": "April 17, 2026",
+  "summary": "With Opus 4.7, we also launched Claude Design, a new Anthropic Labs product that lets you collaborate with Claude to create visual outputs like designs, prototypes, slides, and one-pagers. For more information, see Get started with Claude Design .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude now works with more security and compliance tools",
+  "url": "https://support.claude.com/en/articles/15167101-get-started-with-claude-compliance-api-integrations",
+  "published": "May 21, 2026",
+  "summary": "We introduced Claude Compliance API integrations with notable security and compliance tools. Now IT and security teams can govern Claude across our platform and suite of products, the same way they govern other applications in their stack. Learn how to get started with Claude Compliance API integrations .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Enterprise plans can manage connector access with custom roles",
+  "url": "https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans#h_979e558d00",
+  "published": "May 28, 2026",
+  "summary": "We added connector permissions to extend the existing custom roles framework and allow administrators to control which connectors, and which individual tools on those connectors, are available to each custom role. For more information, see Manage custom roles on Enterprise plans .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Opus 4.8 launch",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "May 28, 2026",
+  "summary": "We’ve upgraded Claude Opus to a new version. Claude Opus 4.8 shows improvements over Opus 4.7 in coding, agentic skills, reasoning, and practical knowledge work tasks. For more information, see our blog post: Introducing Claude Opus 4.8 .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Enterprise plans can manage admin permissions with custom roles",
+  "url": "https://support.claude.com/en/articles/13930452-manage-custom-roles-on-enterprise-plans#h_fde60b08bd",
+  "published": "June 2, 2026",
+  "summary": "We extended the existing custom roles framework by adding admin permissions. Admin permissions give members access to specific administrative areas, like billing or privacy, without the need to make them Owners. For more information, see Manage custom roles on Enterprise plans .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Fable 5 launch",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "June 9, 2026",
+  "summary": "We launched Claude Fable 5, a Mythos-class model that we’ve made safe for general use. For more information, see our blog post: Claude Fable 5 and Claude Mythos 5 .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Edit Claude’s drafts in place",
+  "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them#h_9cbf05e668",
+  "published": "June 12, 2026",
+  "summary": "When Claude writes a draft in chat or Claude Cowork (a report, a plan, a brief), it opens right beside your chat. Highlight the part you want changed, type the change, and Claude makes the edit right where you marked it. No switching apps, no re-describing paragraphs in chat. For more information, see Work with artifacts .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Access to Claude Fable 5 and Claude Mythos 5 suspended",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "June 12, 2026",
+  "summary": "We've suspended access to Claude Fable 5 and Claude Mythos 5. We aim to return access as quickly as we can. See our statement for more information.",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Delegate work to Claude in Slack with Claude Tag",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "June 23, 2026",
+  "summary": "Team and Enterprise plans can now tag Claude directly in Slack conversations and delegate tasks to it while they focus on other work. For more information, see our blog post: Introducing Claude Tag .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Enable Trusted Devices for Remote Control",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "June 25, 2026",
+  "summary": "Admins for Team and Enterprise plans can now require members to verify their device before viewing or steering local Claude Code sessions remotely. For more information, see Trusted Devices .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Sonnet 5 launch",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "June 30, 2026",
+  "summary": "We launched Claude Sonnet 5, our most agentic Sonnet model yet, with substantial improvements over Sonnet 4.6 in reasoning, tool use, coding, and knowledge work. For more information, see our blog post: Introducing Claude Sonnet 5 .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Model entitlements for Enterprise plans (beta)",
+  "url": "https://support.claude.com/en/articles/15694740",
+  "published": "July 1, 2026",
+  "summary": "Admins on Enterprise plans can now control what models their users have access to, and what effort level settings they can use. For more information, see Manage model access for your organization .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Write tools for the Microsoft 365 connector",
+  "url": "https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector#h_a51d877afd",
+  "published": "July 7, 2026",
+  "summary": "The Microsoft 365 connector now goes beyond search. With write tools enabled, Claude can draft, send, and organize email, manage calendar events, update mailbox settings, and create and update files in OneDrive and SharePoint. Read and search tools work as before, and Teams remains read-only. Before members can use write tools, a Microsoft Entra administrator needs to consent to the updated permission set and an admin needs to enable them for the organization. For more information, see Set up the Microsoft 365 connector and Connect to Microsoft 365 .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Cowork on web and mobile",
+  "url": "https://support.claude.com/en/articles/15520349",
+  "published": "July 7, 2026",
+  "summary": "Claude Cowork is now available on web and mobile in addition to desktop. We are rolling this capability out over the next several weeks starting with the Max plan, with more plans to follow. Cowork runs your sessions remotely (in beta), so your sessions and files are saved to your Claude account and go where you go, on any device. Work continues when you close your laptop, and scheduled tasks run with no device online. Chat and Cowork also share one home now, with one place for your projects and artifacts across both. For more information, see Use Claude Cowork on web, desktop, and mobile .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "A new way to reflect with Claude",
+  "url": "https://support.claude.com/en/articles/15672559",
+  "published": "July 9, 2026",
+  "summary": "Your monthly recap is a new feature at Settings > Reflect that shows you the topics you spent time on, your most active day and peak hour, and observations about how you work with Claude. It's in beta on Free, Pro, and Max plans on the web and Claude Desktop, and requires memory to be on. Alongside it, Settings > Time and focus lets you set optional break reminders and quiet hours. For more information, refer to See your monthly recap and Set break reminders and quiet hours .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Updated memory for Claude",
+  "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+  "published": "July 10, 2026",
+  "summary": "Memory on Claude now works as a set of individual, categorized entries that Claude reads and updates during your conversations, replacing the previous daily memory summary. See Use Claude’s chat search and memory to build on previous context .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "HIPAA configuration for your Claude organizations is now self-serve",
+  "url": "https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans",
+  "published": "July 14, 2026",
+  "summary": "You can now manage HIPAA readiness for your Claude organizations yourself. This applies to both Claude Enterprise and the Claude Platform (API). In each product, an eligible admin can review the Business Associate Agreement (BAA), download the implementation guide, and enable the HIPAA configuration in a single flow. For more information, refer to HIPAA-ready Enterprise plans and HIPAA readiness for Claude API .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Opus 5 launch",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "July 24, 2026",
+  "summary": "We launched Claude Opus 5, a thoughtful and proactive model that comes close to the frontier intelligence of Claude Fable 5 at half the price. For more information, see our blog post: Claude Opus 5 .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Skill and plugin security scanning (beta)",
+  "url": "https://support.claude.com/en/articles/15927065",
+  "published": "August 6, 2026",
+  "summary": "Enterprise plans can now turn on skill and plugin security scanning to automatically check third-party skills and plugins for malicious content when someone uploads or edits them. For more information, see Get started with skill and plugin scanning .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Memory in Claude Cowork, editable topics, and a sensitive topics setting",
+  "url": "https://support.claude.com/en/articles/11817273",
+  "published": "August 25, 2026",
+  "summary": "Memory now works across chat and Cowork in the cloud. Everything Claude remembers is listed under Topics in Settings > Memory , where you can edit or delete any item. Topics such as health or beliefs stay out of memory unless you turn on Include sensitive topics in memory . See Use Claude's chat search and memory to build on previous context .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Fable 5.1 and Claude Mythos 5.1 launch",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "September 1, 2026",
+  "summary": "We just launched Claude Fable 5.1 and Claude Mythos 5.1, the world’s most advanced models for coding and knowledge work. For more information, see our blog post: Claude Fable 5.1 and Mythos 5.1 .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Smart reports (beta)",
+  "url": "https://support.claude.com/en/articles/16893491-get-started-with-smart-reports",
+  "published": "September 10, 2026",
+  "summary": "We’ve launched smart reports, which analyze how a team uses Claude and report on the work getting done, what it costs, where sessions run into friction, and which repeated patterns are worth packaging as shared skills. Smart reports are available in beta on Claude Enterprise plans. Learn more in Get started with smart reports .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Launching Salesforce in Claude (beta)",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "September 15, 2026",
+  "summary": "We've launched Salesforce in Claude, a plugin that brings a seller’s accounts, opportunities, and pipeline into Claude with 37 pre-built sales skills. Prep a call, review a deal, create a pipeline dashboard, and send your forecast all from Claude. It’s now available in beta on all paid plans for organizations Salesforce approves through its beta sign-up. For more information, see our blog post: Bringing Salesforce into Claude .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Create designs, decks, and docs in any conversation",
+  "url": "https://support.claude.com/en/articles/17153992",
+  "published": "September 16, 2026",
+  "summary": "You can now ask for a design, deck, or document in any conversation with Claude, including in Claude Code and the Artifacts tab, and edit it with Claude or directly as you work. Claude Design works inside your conversations with all of its features, including on-canvas editing and importing your design system. Claude Slides gives presentations their own starting point, and Claude Docs is a new way to write living documents with Claude and your team. Artifacts, including Claude Design, Claude Slides, and Claude Docs, are available on every plan, including Free. On Enterprise plans, Claude Design, Claude Slides, and Claude Docs are in beta. Learn more in What are artifacts and how do I use them? and Get started with Claude Docs .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Cowork comes to every conversation",
+  "url": "https://support.claude.com/en/articles/16761823",
+  "published": "September 16, 2026",
+  "summary": "We're rolling out a new Claude experience that makes everything Claude Cowork does available from any conversation. Ask a quick question or hand Claude a bigger task, like a report, spreadsheet, or presentation, without choosing a mode first. Your chats, Cowork tasks, projects, connectors, and skills carry over. The new experience is rolling out gradually to Pro and Max plans on web, desktop, and mobile. Learn more in Claude Cowork and chat are one Claude .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Opus 5.5 launch",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "September 22, 2026",
+  "summary": "We just launched Claude Opus 5.5, the first model in our new Claude 5.5 family. It performs at the level of Claude Fable 5.1 on most work and costs 40% less to run than Opus 5. For more information, see our blog post: Introducing Claude Opus 5.5 .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Build plugins for Claude",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "September 25, 2026",
+  "summary": "You can now submit plugins to the Claude directory through a new developer portal, track them through review, and see usage analytics once they’re live. For more information, see our blog post: Build plugins for Claude .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Sonnet 5.5 launch",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "September 28, 2026",
+  "summary": "We just launched Claude Sonnet 5.5, the second model in our Claude 5.5 family. Sonnet 5.5 is a faster, lower-cost complement to Claude Opus 5.5. For more information, see our blog post: Introducing Claude Sonnet 5.5 .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Monthly API credits for Max and Team plans",
+  "url": "https://support.claude.com/en/articles/17154008",
+  "published": "October 7, 2026",
+  "summary": "Max and Team plans now include monthly API credits for running your own apps and agents on the Claude Platform. They roll out over a few days. Claim them by linking a Claude Console organization in Settings > Billing (Max) or Organization settings > Billing (Team). Learn more about monthly API credits for Max and Team plans .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Haiku 5.5 launch",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "October 7, 2026",
+  "summary": "We just launched Claude Haiku 5.5, the cheapest, fastest, and most capable small model we’ve released, designed for high-volume, cost-sensitive tasks. For more information, see our blog post: Claude Haiku 5.5 .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Claude Duet research preview for Pro and Max plans",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "October 21, 2026",
+  "summary": "We just opened a research preview for users on Pro and Max plans: Claude Duet, a new app where Claude works as a proactive agent. For more information, see our blog post: Introducing Claude Duet .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Personal Finance in Claude",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "November 5, 2026",
+  "summary": "We’re rolling out Personal Finance, a beta that lets you link your bank, credit card, loan, and investment accounts to Claude, so you can see your balances and spending on one page and ask Claude questions about your own money. It's available on Pro, Max, and Ultra plans, and is available in the US only. For more information, see our blog post: Introducing Personal Finance in Claude .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "New security and admin controls for Enterprise plans",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "November 5, 2026",
+  "summary": "Claude Enterprise has new security and admin features, including a security center, inference hooks, centralized management, and additional access controls, several in beta. For more information, see our blog post: More visibility and control over Claude Enterprise for security teams .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Track spend by cost code with project tags (beta)",
+  "url": "https://support.claude.com/en/articles/18251257-track-spend-by-project-with-tags",
+  "published": "November 6, 2026",
+  "summary": "Eligible Enterprise organizations can now tag projects with the codes they already use, like a charge code or client-matter number, and see most spend in those projects by tag. This feature is available in beta. For more information, see Track spend by cost code with project tags .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Add Claude to your meetings",
+  "url": "https://support.claude.com/en/articles/18325154-use-claude-meetings",
+  "published": "November 12, 2026",
+  "summary": "Claude Meetings is rolling out in beta on Team and Enterprise plans in Claude and Claude Desktop. You can add Claude to a Google Meet call as a visible participant that takes notes, answers questions, and builds artifacts, such as docs, whiteboards, and slides, during the call. For more information, see Use Claude Meetings .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Choose a release channel in Claude Desktop",
+  "url": "https://support.claude.com/en/articles/10065433-install-claude-desktop#h_ac219b3bde",
+  "published": "November 17, 2026",
+  "summary": "You can now use a release channel to set which version of Claude Desktop you get when the app updates. Stable stays the default and gets new versions less often, after more testing. Latest gets a new version about once a day, so fixes and new features reach you sooner. For more information, see Choose a release channel .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Computer use (beta) for Team and Enterprise plans",
+  "url": "https://support.claude.com/en/articles/18483812-set-up-computer-use-for-team-and-enterprise-plans",
+  "published": "November 20, 2026",
+  "summary": "Computer use lets Claude see a user's screen and work in the desktop apps they allow. It works in the new Claude experience in Claude Desktop, and from Claude on the web and Claude Mobile where Computer access is on. It's now available in beta on Team and Enterprise plans, and is rolling out to organizations gradually. For more information, see Set up computer use for Team and Enterprise plans .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "A refreshed look for Claude Mobile",
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "published": "November 20, 2026",
+  "summary": "A refreshed look for Claude Mobile is rolling out gradually, starting with Claude for iOS. Your chats, projects, and plan stay the same. There's nothing to turn on. Keep your app updated, and note that the new look needs iOS 26 or later.",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": false,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Send files to connected apps and save files from them (beta)",
+  "url": "https://support.claude.com/en/articles/18534325",
+  "published": "November 24, 2026",
+  "summary": "Claude can now send a file to an app you've connected, or save a file that the app offers. File transfers with connectors are rolling out gradually in beta on Pro, Max, and Ultra plans, and on Team and Enterprise plans when an owner turns them on. For more information, see Send files to connected apps and save files from them .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Install artifacts as apps (beta)",
+  "url": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app",
+  "published": "November 24, 2026",
+  "summary": "You can now install an artifact that Claude makes for you as an app on your Mac or Windows computer. It gets its own window and icon, opens like any other app, and can even interact with the operating system the way any other app might. This feature is currently in beta. For more information, see Install an app as an artifact .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
+  "source": "apps",
+  "title": "Monthly recap is out of beta",
+  "url": "https://support.claude.com/en/articles/15672559-see-your-monthly-recap",
+  "published": "November 24, 2026",
+  "summary": "The monthly recap (Reflect, in Settings) is now out of beta for Free, Pro, Max, and Ultra plans on the web, Claude Desktop, and Claude for iOS and Android. Recaps can now draw on your Claude Code sessions and Claude Cowork tasks in the cloud, and you can delete your stored recaps from the page. For more information, see See your monthly recap .",
+  "tags": [
+   "claude.ai"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:52:29Z"
+ },
+ {
   "source": "anthropic",
   "title": "Ai for science program rules",
   "url": "https://www.anthropic.com/ai-for-science-program-rules",
@@ -43,30 +1123,6 @@
   "summary": "Added skills from MCP servers (beta). They show as `server:skill` in the `/` menu; other skills keep their names • Added a `PreSkillShellCommand` hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start • Added \"Always deliver\" to the prompt for held messages from other sessions • Added a footer line that stays while a flagged message has your session on a different model, until you pick one with `/model` • Added an OpenTelemetry `assistant_response` event for text Claude sends through…",
   "tags": [
    "claude-code"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:53Z"
- },
- {
-  "source": "apps",
-  "title": "See your monthly recap",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "November 24, 2026",
-  "summary": "Monthly recap is out of beta The monthly recap (Reflect, in Settings) is now out of beta for Free, Pro, Max, and Ultra plans on the web, Claude Desktop, and Claude for iOS and Android. Recaps can now draw on your Claude Code sessions and Claude Cowork tasks in the cloud, and you can delete your stored recaps from the page. For more information, see See your monthly recap . Install artifacts as apps (beta) You can now install an artifact that Claude makes for you as an app on your Mac or Windows computer. It gets its own window and icon, opens like any other app, and can even interact with…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:53Z"
- },
- {
-  "source": "apps",
-  "title": "Monthly recap is out of beta",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "November 24, 2026",
-  "summary": "Monthly recap is out of beta The monthly recap (Reflect, in Settings) is now out of beta for Free, Pro, Max, and Ultra plans on the web, Claude Desktop, and Claude for iOS and Android. Recaps can now draw on your Claude Code sessions and Claude Cowork tasks in the cloud, and you can delete your stored recaps from the page. For more information, see See your monthly recap . Install artifacts as apps (beta) You can now install an artifact that Claude makes for you as an app on your Mac or Windows computer. It gets its own window and icon, opens like any other app, and can even interact with…",
-  "tags": [
-   "claude.ai"
   ],
   "hot": true,
   "first_seen": "2026-11-30T19:36:53Z"
@@ -708,1693 +1764,637 @@
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "our docs",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 1, 2025",
-  "summary": "Project Sharing Enabled project permissions and sharing for Team and Enterprise plans. See Organization-wide sharing for more information. Note: Refer to our docs for historical release notes. Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction",
+  "source": "platform",
+  "title": "Our prompt generator tool is now available in the Developer Console. The prompt generator helps you guide Claude to generate high-quality…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "May 10, 2024",
+  "summary": "Our prompt generator tool is now available in the Developer Console. The prompt generator helps you guide Claude to generate high-quality prompts tailored to your specific tasks. Read more in our prompt generator blog post.",
   "tags": [
-   "claude.ai"
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "Tool use is out of beta across the Claude API, Amazon Bedrock, and Vertex AI, with no beta header required.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "May 30, 2024",
+  "summary": "Tool use is out of beta across the Claude API, Amazon Bedrock, and Vertex AI, with no beta header required.",
+  "tags": [
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "Claude Sonnet 3.5, our most intelligent model yet, is now available across the Claude API, Amazon Bedrock, and Vertex AI.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "June 20, 2024",
+  "summary": "Claude Sonnet 3.5, our most intelligent model yet, is now available across the Claude API, Amazon Bedrock, and Vertex AI.",
+  "tags": [
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "View your current API rate limits in the new Rate Limits tab in the Developer Console.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "June 27, 2024",
+  "summary": "View your current API rate limits in the new Rate Limits tab in the Developer Console.",
+  "tags": [
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Note",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 1, 2025",
-  "summary": "Project Sharing Enabled project permissions and sharing for Team and Enterprise plans. See Organization-wide sharing for more information. Note: Refer to our docs for historical release notes. Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction",
+  "source": "platform",
+  "title": "View API usage and billing broken down by dollar amount, token count, and API keys in the new Usage and Cost tabs in the Developer Console.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "June 27, 2024",
+  "summary": "View API usage and billing broken down by dollar amount, token count, and API keys in the new Usage and Cost tabs in the Developer Console.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Organization-wide sharing",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 1, 2025",
-  "summary": "Project Sharing Enabled project permissions and sharing for Team and Enterprise plans. See Organization-wide sharing for more information. Note: Refer to our docs for historical release notes. Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction",
+  "source": "platform",
+  "title": "Compare the outputs from different prompts side by side in the new output comparison mode in the Developer Console.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "July 9, 2024",
+  "summary": "Compare the outputs from different prompts side by side in the new output comparison mode in the Developer Console.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Project Sharing",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 1, 2025",
-  "summary": "Project Sharing Enabled project permissions and sharing for Team and Enterprise plans. See Organization-wide sharing for more information. Note: Refer to our docs for historical release notes. Did this answer your question? Disappointed Reaction Neutral Reaction Smiley Reaction",
+  "source": "platform",
+  "title": "Automatically generate test cases for your prompts using Claude in the Developer Console.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "July 9, 2024",
+  "summary": "Automatically generate test cases for your prompts using Claude in the Developer Console.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Models overview",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 5, 2025",
-  "summary": "Claude Opus 4.1 Claude Opus 4.1 (an incremental update to Opus 4) brings enhanced performance as our most capable model for complex reasoning, analysis, and creative tasks. Read our announcement here: Claude Opus 4.1 . Refer to Models overview for more specific information about Opus 4.1.",
+  "source": "platform",
+  "title": "Generate outputs up to 8,192 tokens in length from Claude Sonnet 3.5 with the new `anthropic-beta: max-tokens-3-5-sonnet-2024-07-15` header.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "July 15, 2024",
+  "summary": "Generate outputs up to 8,192 tokens in length from Claude Sonnet 3.5 with the new `anthropic-beta: max-tokens-3-5-sonnet-2024-07-15` header.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": true,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Claude Opus 4.1",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 5, 2025",
-  "summary": "Claude Opus 4.1 Claude Opus 4.1 (an incremental update to Opus 4) brings enhanced performance as our most capable model for complex reasoning, analysis, and creative tasks. Read our announcement here: Claude Opus 4.1 . Refer to Models overview for more specific information about Opus 4.1.",
+  "source": "platform",
+  "title": "Prompt caching is now available as a beta feature in the Claude API. Cache and reuse prompts to reduce latency by up to 80 percent and…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "August 14, 2024",
+  "summary": "Prompt caching is now available as a beta feature in the Claude API. Cache and reuse prompts to reduce latency by up to 80 percent and costs by up to 90 percent.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": true,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Automated Security Reviews in Claude Code",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 6, 2025",
-  "summary": "Claude Code Security Reviews Two new cybersecurity features were added to Claude Code: /security-review command GitHub Actions See Automated Security Reviews in Claude Code .",
+  "source": "platform",
+  "title": "Outputs of 8,192 tokens on Claude Sonnet 3.5 are out of beta and no longer require the `max-tokens-3-5-sonnet-2024-07-15` header.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "August 19, 2024",
+  "summary": "Outputs of 8,192 tokens on Claude Sonnet 3.5 are out of beta and no longer require the `max-tokens-3-5-sonnet-2024-07-15` header.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
-  "hot": false,
+  "hot": true,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Claude Code Security Reviews",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 6, 2025",
-  "summary": "Claude Code Security Reviews Two new cybersecurity features were added to Claude Code: /security-review command GitHub Actions See Automated Security Reviews in Claude Code .",
+  "source": "platform",
+  "title": "We’ve added support for usage of the SDK in browsers by returning CORS headers in the API responses. Set `dangerouslyAllowBrowser: true`…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "August 22, 2024",
+  "summary": "We’ve added support for usage of the SDK in browsers by returning CORS headers in the API responses. Set `dangerouslyAllowBrowser: true` in the SDK instantiation to enable this feature.",
   "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Searching past chats",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 11, 2025",
-  "summary": "Ability to search past conversations Users on Max, Team, Enterprise plans can prompt Claude to search over past chats, allowing finer-grained context continuation and synthesizing across topics. See Searching past chats .",
-  "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Ability to search past conversations",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 11, 2025",
-  "summary": "Ability to search past conversations Users on Max, Team, Enterprise plans can prompt Claude to search over past chats, allowing finer-grained context continuation and synthesizing across topics. See Searching past chats .",
+  "source": "platform",
+  "title": "We announced the deprecation of the Claude 1 models. Read more in Model deprecations.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "September 4, 2024",
+  "summary": "We announced the deprecation of the Claude 1 models. Read more in Model deprecations.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "1M token context window",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 12, 2025",
-  "summary": "1M token context window The 1M token context window for Claude Sonnet 4 is currently in beta for API organizations in usage tier 4, or with custom rate limits. See 1M token context window in our docs for more information.",
+  "source": "platform",
+  "title": "We’ve added Workspaces to the Developer Console. Workspaces allow you to set custom spend or rate limits, group API keys, track usage by…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "September 10, 2024",
+  "summary": "We’ve added Workspaces to the Developer Console. Workspaces allow you to set custom spend or rate limits, group API keys, track usage by project, and control access with user roles. Read more in our Workspaces blog post.",
   "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "How to change your Team plan from monthly to annual billing",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 15, 2025",
-  "summary": "Ability to change monthly Team plan billing to annual Allowing Team plan organizations with monthly billing to upgrade to annual billing. See How to change your Team plan from monthly to annual billing .",
-  "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Ability to change monthly Team plan billing to annual",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 15, 2025",
-  "summary": "Ability to change monthly Team plan billing to annual Allowing Team plan organizations with monthly billing to upgrade to annual billing. See How to change your Team plan from monthly to annual billing .",
+  "source": "platform",
+  "title": "We’ve added the ability to disable parallel tool use in the API. Set `disable_parallel_tool_use: true` in the `tool_choice` field to…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "October 3, 2024",
+  "summary": "We’ve added the ability to disable parallel tool use in the API. Set `disable_parallel_tool_use: true` in the `tool_choice` field to ensure that Claude uses at most one tool. Read more in Parallel tool use.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Extra Usage for Team and Enterprise Plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 20, 2025",
-  "summary": "Premium seats with Claude Code for Team and Enterprise plans Introduced a premium seat tier for Team and Enterprise plans offering more usage and access to Claude Code. Refer to the following articles for more information: Purchasing and managing seats Using Claude Code with your Team or Enterprise plan Extra usage for Team and Enterprise plans A new setting allows Team and Enterprise plan users to purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit. See Extra Usage for Team and Enterprise Plans .",
+  "source": "platform",
+  "title": "We’ve deprecated the Build and Scale plans in favor of a standard feature suite (formerly referred to as Build), along with additional…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "October 8, 2024",
+  "summary": "We’ve deprecated the Build and Scale plans in favor of a standard feature suite (formerly referred to as Build), along with additional features that are available through sales. Read more in our API pricing information.",
   "tags": [
-   "claude.ai"
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "We’ve loosened restrictions on the ordering of `user`/`assistant` turns in our Messages API. Consecutive `user`/`assistant` messages will…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "October 8, 2024",
+  "summary": "We’ve loosened restrictions on the ordering of `user`/`assistant` turns in our Messages API. Consecutive `user`/`assistant` messages will be combined into a single message instead of erroring, and we no longer require the first input message to be a `user` message.",
+  "tags": [
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Extra usage for Team and Enterprise plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 20, 2025",
-  "summary": "Premium seats with Claude Code for Team and Enterprise plans Introduced a premium seat tier for Team and Enterprise plans offering more usage and access to Claude Code. Refer to the following articles for more information: Purchasing and managing seats Using Claude Code with your Team or Enterprise plan Extra usage for Team and Enterprise plans A new setting allows Team and Enterprise plan users to purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit. See Extra Usage for Team and Enterprise Plans .",
+  "source": "platform",
+  "title": "The Message Batches API is now available in beta. Process large batches of queries asynchronously in the Claude API for 50 percent less…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "October 8, 2024",
+  "summary": "The Message Batches API is now available in beta. Process large batches of queries asynchronously in the Claude API for 50 percent less cost. Read more in Batch processing.",
   "tags": [
-   "claude.ai"
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "Claude Sonnet 3.5, our most intelligent model yet, just got an upgrade and is now available on the Claude API. Read more in the Claude…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "October 22, 2024",
+  "summary": "Claude Sonnet 3.5, our most intelligent model yet, just got an upgrade and is now available on the Claude API. Read more in the Claude Sonnet documentation.",
+  "tags": [
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "We’ve added Anthropic-defined computer use tools to our API for use with the new Claude Sonnet 3.5. Read more in Computer use tool.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "October 22, 2024",
+  "summary": "We’ve added Anthropic-defined computer use tools to our API for use with the new Claude Sonnet 3.5. Read more in Computer use tool.",
+  "tags": [
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "We’ve also added token counting, which allows you to determine the total number of tokens in a Message prior to sending it to Claude. Read…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "November 1, 2024",
+  "summary": "We’ve also added token counting, which allows you to determine the total number of tokens in a Message prior to sending it to Claude. Read more in Token counting.",
+  "tags": [
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Using Claude Code with your Team or Enterprise plan",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 20, 2025",
-  "summary": "Premium seats with Claude Code for Team and Enterprise plans Introduced a premium seat tier for Team and Enterprise plans offering more usage and access to Claude Code. Refer to the following articles for more information: Purchasing and managing seats Using Claude Code with your Team or Enterprise plan Extra usage for Team and Enterprise plans A new setting allows Team and Enterprise plan users to purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit. See Extra Usage for Team and Enterprise Plans .",
+  "source": "platform",
+  "title": "We’ve added PDF support for use with the new Claude Sonnet 3.5. Read more in PDF support.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "November 1, 2024",
+  "summary": "We’ve added PDF support for use with the new Claude Sonnet 3.5. Read more in PDF support.",
   "tags": [
-   "claude.ai"
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "Claude Haiku 3.5 is now available on the Claude API as a text-only model.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "November 4, 2024",
+  "summary": "Claude Haiku 3.5 is now available on the Claude API as a text-only model.",
+  "tags": [
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "We’ve retired the Claude 1 and Instant models. Read more in Model deprecations.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "November 6, 2024",
+  "summary": "We’ve retired the Claude 1 and Instant models. Read more in Model deprecations.",
+  "tags": [
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Purchasing and managing seats",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 20, 2025",
-  "summary": "Premium seats with Claude Code for Team and Enterprise plans Introduced a premium seat tier for Team and Enterprise plans offering more usage and access to Claude Code. Refer to the following articles for more information: Purchasing and managing seats Using Claude Code with your Team or Enterprise plan Extra usage for Team and Enterprise plans A new setting allows Team and Enterprise plan users to purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit. See Extra Usage for Team and Enterprise Plans .",
+  "source": "platform",
+  "title": "We’ve added PDF support for all Claude Sonnet 3.5 models. Read more in PDF support.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "November 13, 2024",
+  "summary": "We’ve added PDF support for all Claude Sonnet 3.5 models. Read more in PDF support.",
   "tags": [
-   "claude.ai"
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "We’ve added support for tool use in the Console Workbench.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "November 20, 2024",
+  "summary": "We’ve added support for tool use in the Console Workbench.",
+  "tags": [
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Premium seats with Claude Code for Team and Enterprise plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 20, 2025",
-  "summary": "Premium seats with Claude Code for Team and Enterprise plans Introduced a premium seat tier for Team and Enterprise plans offering more usage and access to Claude Code. Refer to the following articles for more information: Purchasing and managing seats Using Claude Code with your Team or Enterprise plan Extra usage for Team and Enterprise plans A new setting allows Team and Enterprise plan users to purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit. See Extra Usage for Team and Enterprise Plans .",
+  "source": "platform",
+  "title": "We’ve updated our rate limits for the Messages API. We’ve replaced the tokens per minute rate limit with new input and output tokens per…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "November 20, 2024",
+  "summary": "We’ve updated our rate limits for the Messages API. We’ve replaced the tokens per minute rate limit with new input and output tokens per minute rate limits. Read more in Rate limits.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Making shared artifacts embeddable",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 21, 2025",
-  "summary": "Admin controls for desktop extensions Allows Team and Enterprise plans to enable/disable public desktop extensions and upload custom extensions. See Admin Controls for Desktop Extensions . Making shared artifacts embeddable Claude users with free, Pro, or Max plans can generate an embed code for any published artifacts.",
+  "source": "platform",
+  "title": "We’ve released the Admin API, allowing users to programmatically manage their organization’s resources.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "November 21, 2024",
+  "summary": "We’ve released the Admin API, allowing users to programmatically manage their organization’s resources.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Admin Controls for Desktop Extensions",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 21, 2025",
-  "summary": "Admin controls for desktop extensions Allows Team and Enterprise plans to enable/disable public desktop extensions and upload custom extensions. See Admin Controls for Desktop Extensions . Making shared artifacts embeddable Claude users with free, Pro, or Max plans can generate an embed code for any published artifacts.",
+  "source": "platform",
+  "title": "We’ve added two new **Last used at** and **Cost** columns and the ability to sort by any column on the API keys page of the Developer…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "December 4, 2024",
+  "summary": "We’ve added two new **Last used at** and **Cost** columns and the ability to sort by any column on the API keys page of the Developer Console.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Admin controls for desktop extensions",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 21, 2025",
-  "summary": "Admin controls for desktop extensions Allows Team and Enterprise plans to enable/disable public desktop extensions and upload custom extensions. See Admin Controls for Desktop Extensions . Making shared artifacts embeddable Claude users with free, Pro, or Max plans can generate an embed code for any published artifacts.",
+  "source": "platform",
+  "title": "We’ve added the ability to group by API key on the Usage and Cost pages of the Developer Console.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "December 4, 2024",
+  "summary": "We’ve added the ability to group by API key on the Usage and Cost pages of the Developer Console.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Getting Started with Claude in Chrome",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 26, 2025",
-  "summary": "Claude in Chrome An experimental browser extension that allows Claude to read, click, and navigate websites alongside you. See Getting Started with Claude in Chrome .",
+  "source": "platform",
+  "title": "We also released new official SDKs:",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "December 17, 2024",
+  "summary": "We also released new official SDKs:",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Claude in Chrome",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 26, 2025",
-  "summary": "Claude in Chrome An experimental browser extension that allows Claude to read, click, and navigate websites alongside you. See Getting Started with Claude in Chrome .",
+  "source": "platform",
+  "title": "The following features are now available in the Claude API without a beta header:",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "December 17, 2024",
+  "summary": "The following features are now available in the Claude API without a beta header:",
   "tags": [
-   "claude.ai"
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "We’ve added support for a delete endpoint in the Message Batches API.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "December 19, 2024",
+  "summary": "We’ve added support for a delete endpoint in the Message Batches API.",
+  "tags": [
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Code execution tool",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 27, 2025",
-  "summary": "Code Execution Tool A new API tool that allows Claude to execute Python code in a secure, sandboxed environment. Refer to our docs for more information: Code execution tool .",
+  "source": "platform",
+  "title": "We’ve optimized support for prompt caching in the Message Batches API to improve cache hit rate.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "January 10, 2025",
+  "summary": "We’ve optimized support for prompt caching in the Message Batches API to improve cache hit rate.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Code Execution Tool",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "August 27, 2025",
-  "summary": "Code Execution Tool A new API tool that allows Claude to execute Python code in a secure, sandboxed environment. Refer to our docs for more information: Code execution tool .",
+  "source": "platform",
+  "title": "You can now prefill Claude’s response when using tools.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "January 15, 2025",
+  "summary": "You can now prefill Claude’s response when using tools.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Location, maps, and calendar access on Claude for iOS and Android",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 3, 2025",
-  "summary": "Location, maps, and calendar access on Claude for iOS and Android Claude can now connect with iOS and Android apps to draft calendar events, help you find locations, and manage reminders (iOS only). See updates to the following two articles for more information: Using Claude with iOS Apps Using Claude with Android Apps",
+  "source": "platform",
+  "title": "We’ve updated prompt caching to be easier to use. Now, when you set a cache breakpoint, we’ll automatically read from your longest…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "January 15, 2025",
+  "summary": "We’ve updated prompt caching to be easier to use. Now, when you set a cache breakpoint, we’ll automatically read from your longest previously cached prefix.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Create and edit files with Claude to eliminate hours of busy work",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 9, 2025",
-  "summary": "Creating and editing files with Claude Claude can now create and edit Excel spreadsheets, PowerPoint slide decks, documents, and PDFs directly in the Claude app. Refer to the following two articles for more information: Create and edit files with Claude Create and edit files with Claude to eliminate hours of busy work",
+  "source": "platform",
+  "title": "We announced the deprecation of the Claude 2, Claude 2.1, and Claude Sonnet 3 models. Read more in Model deprecations.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "January 21, 2025",
+  "summary": "We announced the deprecation of the Claude 2, Claude 2.1, and Claude Sonnet 3 models. Read more in Model deprecations.",
   "tags": [
-   "claude.ai"
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "We’ve added support for plain text documents and custom content documents in the Messages API.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "January 23, 2025",
+  "summary": "We’ve added support for plain text documents and custom content documents in the Messages API.",
+  "tags": [
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Creating and editing files with Claude",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 9, 2025",
-  "summary": "Creating and editing files with Claude Claude can now create and edit Excel spreadsheets, PowerPoint slide decks, documents, and PDFs directly in the Claude app. Refer to the following two articles for more information: Create and edit files with Claude Create and edit files with Claude to eliminate hours of busy work",
+  "source": "platform",
+  "title": "We’ve launched the citations capability in the API, allowing Claude to provide source attribution for information. Learn more in Citations.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "January 23, 2025",
+  "summary": "We’ve launched the citations capability in the API, allowing Claude to provide source attribution for information. Learn more in Citations.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Claude’s memory on Team plans and incognito chats for free, Pro, Max, and Team plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 11, 2025",
-  "summary": "Claude’s memory on Team plans and incognito chats for free, Pro, Max, and Team plans Claude can now remember relevant context from your chats and will generate a memory summary. Incognito chats give you a way to exclude conversations from Claude’s memory. Refer to the following new articles for more information: Using Claude’s chat search and memory to build on previous context Importing and exporting your memory from Claude Using incognito chats",
+  "source": "platform",
+  "title": "We’ve moved our Java SDK from alpha to beta.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "January 31, 2025",
+  "summary": "We’ve moved our Java SDK from alpha to beta.",
   "tags": [
-   "claude.ai"
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "We’ve added the `anthropic-organization-id` response header to all API responses. This header provides the organization ID associated with…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "February 10, 2025",
+  "summary": "We’ve added the `anthropic-organization-id` response header to all API responses. This header provides the organization ID associated with the API key used in the request.",
+  "tags": [
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Contextual prompt suggestions",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 16, 2025",
-  "summary": "Claude in Chrome expansion Claude in Chrome expanded to 10,000 Max plan users with the release of new capabilities: Long-running workflows: Claude in Chrome can handle more complex, multi-step workflows, and continue working even when you switch tabs (as long as Chrome is open). /slash commands: Save your best-working prompts as shortcuts (/slash commands) and reuse these proven workflows instantly without retyping instructions to Claude. Contextual prompt suggestions: Claude in Chrome gives contextual prompt suggestions or helpful tips based on what website you’re on.",
+  "source": "platform",
+  "title": "We’ve released updated versions of our tools that decouple the text editor and bash tools from the computer use system prompt:",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "February 24, 2025",
+  "summary": "We’ve released updated versions of our tools that decouple the text editor and bash tools from the computer use system prompt:",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "/slash commands",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 16, 2025",
-  "summary": "Claude in Chrome expansion Claude in Chrome expanded to 10,000 Max plan users with the release of new capabilities: Long-running workflows: Claude in Chrome can handle more complex, multi-step workflows, and continue working even when you switch tabs (as long as Chrome is open). /slash commands: Save your best-working prompts as shortcuts (/slash commands) and reuse these proven workflows instantly without retyping instructions to Claude. Contextual prompt suggestions: Claude in Chrome gives contextual prompt suggestions or helpful tips based on what website you’re on.",
+  "source": "platform",
+  "title": "We’ve changed the default temperature in the Console for new prompts from 0 to 1 for consistency with the default temperature in the API.…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "February 24, 2025",
+  "summary": "We’ve changed the default temperature in the Console for new prompts from 0 to 1 for consistency with the default temperature in the API. Existing saved prompts are unchanged.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Long-running workflows",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 16, 2025",
-  "summary": "Claude in Chrome expansion Claude in Chrome expanded to 10,000 Max plan users with the release of new capabilities: Long-running workflows: Claude in Chrome can handle more complex, multi-step workflows, and continue working even when you switch tabs (as long as Chrome is open). /slash commands: Save your best-working prompts as shortcuts (/slash commands) and reuse these proven workflows instantly without retyping instructions to Claude. Contextual prompt suggestions: Claude in Chrome gives contextual prompt suggestions or helpful tips based on what website you’re on.",
+  "source": "platform",
+  "title": "We’ve released a token-efficient tool use implementation, improving overall performance when using tools with Claude. Learn more in Tool…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "February 24, 2025",
+  "summary": "We’ve released a token-efficient tool use implementation, improving overall performance when using tools with Claude. Learn more in Tool use with Claude.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Claude in Chrome expansion",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 16, 2025",
-  "summary": "Claude in Chrome expansion Claude in Chrome expanded to 10,000 Max plan users with the release of new capabilities: Long-running workflows: Claude in Chrome can handle more complex, multi-step workflows, and continue working even when you switch tabs (as long as Chrome is open). /slash commands: Save your best-working prompts as shortcuts (/slash commands) and reuse these proven workflows instantly without retyping instructions to Claude. Contextual prompt suggestions: Claude in Chrome gives contextual prompt suggestions or helpful tips based on what website you’re on.",
+  "source": "platform",
+  "title": "We’ve added vision support to Claude Haiku 3.5, enabling the model to analyze images.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "February 24, 2025",
+  "summary": "We’ve added vision support to Claude Haiku 3.5, enabling the model to analyze images.",
   "tags": [
-   "claude.ai"
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "We’ve launched Claude Sonnet 3.7, our most intelligent model yet. Claude Sonnet 3.7 can produce near-instant responses or show its…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "February 24, 2025",
+  "summary": "We’ve launched Claude Sonnet 3.7, our most intelligent model yet. Claude Sonnet 3.7 can produce near-instant responses or show its extended thinking step-by-step. One model, two ways to think. Learn more about all Claude models in Models overview.",
+  "tags": [
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "We’ve launched an OpenAI-compatible API endpoint, allowing you to test Claude models by changing only your API key, base URL, and model…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "February 27, 2025",
+  "summary": "We’ve launched an OpenAI-compatible API endpoint, allowing you to test Claude models by changing only your API key, base URL, and model name in existing OpenAI integrations. This compatibility layer supports core chat completions functionality. Learn more in OpenAI SDK compatibility.",
+  "tags": [
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Using incognito chats",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 18, 2025",
-  "summary": "Claude’s memory on Enterprise plans Users on Enterprise plans can leverage memory; Claude can now remember relevant context from your chats and generate a memory summary. Incognito chats give you a way to exclude conversations from Claude’s memory. Refer to the following articles for more information: Using Claude’s chat search and memory to build on previous context Importing and exporting your memory from Claude Using incognito chats",
+  "source": "platform",
+  "title": "We’ve added support for a `none` option to the `tool_choice` parameter in the Messages API that prevents Claude from calling any tools.…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "February 27, 2025",
+  "summary": "We’ve added support for a `none` option to the `tool_choice` parameter in the Messages API that prevents Claude from calling any tools. Additionally, you’re no longer required to provide any `tools` when including `tool_use` and `tool_result` blocks.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Importing and exporting your memory from Claude",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 18, 2025",
-  "summary": "Claude’s memory on Enterprise plans Users on Enterprise plans can leverage memory; Claude can now remember relevant context from your chats and generate a memory summary. Incognito chats give you a way to exclude conversations from Claude’s memory. Refer to the following articles for more information: Using Claude’s chat search and memory to build on previous context Importing and exporting your memory from Claude Using incognito chats",
+  "source": "platform",
+  "title": "We’ve added URL source blocks for images and PDFs in the Messages API. You can now reference images and PDFs directly through a URL…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "February 27, 2025",
+  "summary": "We’ve added URL source blocks for images and PDFs in the Messages API. You can now reference images and PDFs directly through a URL instead of having to base64-encode them. Learn more in Vision and PDF support.",
   "tags": [
-   "claude.ai"
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Using Claude’s chat search and memory to build on previous context",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 18, 2025",
-  "summary": "Claude’s memory on Enterprise plans Users on Enterprise plans can leverage memory; Claude can now remember relevant context from your chats and generate a memory summary. Incognito chats give you a way to exclude conversations from Claude’s memory. Refer to the following articles for more information: Using Claude’s chat search and memory to build on previous context Importing and exporting your memory from Claude Using incognito chats",
+  "source": "platform",
+  "title": "We’ve moved our Go SDK from alpha to beta.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "March 31, 2025",
+  "summary": "We’ve moved our Go SDK from alpha to beta.",
   "tags": [
-   "claude.ai"
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "Our Java SDK has moved from beta to its first stable release.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "March 31, 2025",
+  "summary": "Our Java SDK has moved from beta to its first stable release.",
+  "tags": [
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "We launched the Ruby SDK in beta.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "April 9, 2025",
+  "summary": "We launched the Ruby SDK in beta.",
+  "tags": [
+   "api"
+  ],
+  "hot": true,
+  "first_seen": "2026-11-30T19:36:42Z"
+ },
+ {
+  "source": "platform",
+  "title": "You must now specify cache control directly in the parent `content` block of `tool_result` and `document.source`. For backward…",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "May 1, 2025",
+  "summary": "You must now specify cache control directly in the parent `content` block of `tool_result` and `document.source`. For backward compatibility, if the API detects cache control on the last block in `tool_result.content` or `document.source.content`, it will automatically apply that cache control to the parent block instead. Cache control on any other blocks within `tool_result.content` and `document.source.content` will result in a validation error.",
+  "tags": [
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"
  },
  {
-  "source": "apps",
-  "title": "Claude’s memory on Enterprise plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 18, 2025",
-  "summary": "Claude’s memory on Enterprise plans Users on Enterprise plans can leverage memory; Claude can now remember relevant context from your chats and generate a memory summary. Incognito chats give you a way to exclude conversations from Claude’s memory. Refer to the following articles for more information: Using Claude’s chat search and memory to build on previous context Importing and exporting your memory from Claude Using incognito chats",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Get notified when Claude needs you",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 29, 2025",
-  "summary": "Claude Sonnet 4.5 launch We released our newest model, Sonnet 4.5. This is the best model in the world for real-world agents, coding, and computer use. Read our blog post here: Claude Sonnet 4.5 . Creating and editing files with Claude for Pro plans and mobile Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android. See this updated article for more information: Create and edit files with Claude . Claude in Chrome updates The remaining Max users on our waitlist were granted access to Claude…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Smarter on the sites you use every day",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 29, 2025",
-  "summary": "Claude Sonnet 4.5 launch We released our newest model, Sonnet 4.5. This is the best model in the world for real-world agents, coding, and computer use. Read our blog post here: Claude Sonnet 4.5 . Creating and editing files with Claude for Pro plans and mobile Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android. See this updated article for more information: Create and edit files with Claude . Claude in Chrome updates The remaining Max users on our waitlist were granted access to Claude…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Work across multiple tabs",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 29, 2025",
-  "summary": "Claude Sonnet 4.5 launch We released our newest model, Sonnet 4.5. This is the best model in the world for real-world agents, coding, and computer use. Read our blog post here: Claude Sonnet 4.5 . Creating and editing files with Claude for Pro plans and mobile Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android. See this updated article for more information: Create and edit files with Claude . Claude in Chrome updates The remaining Max users on our waitlist were granted access to Claude…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Powered by Sonnet 4.5",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 29, 2025",
-  "summary": "Claude Sonnet 4.5 launch We released our newest model, Sonnet 4.5. This is the best model in the world for real-world agents, coding, and computer use. Read our blog post here: Claude Sonnet 4.5 . Creating and editing files with Claude for Pro plans and mobile Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android. See this updated article for more information: Create and edit files with Claude . Claude in Chrome updates The remaining Max users on our waitlist were granted access to Claude…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Create and edit files with Claude",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 29, 2025",
-  "summary": "Claude Sonnet 4.5 launch We released our newest model, Sonnet 4.5. This is the best model in the world for real-world agents, coding, and computer use. Read our blog post here: Claude Sonnet 4.5 . Creating and editing files with Claude for Pro plans and mobile Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android. See this updated article for more information: Create and edit files with Claude . Claude in Chrome updates The remaining Max users on our waitlist were granted access to Claude…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Creating and editing files with Claude for Pro plans and mobile",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 29, 2025",
-  "summary": "Claude Sonnet 4.5 launch We released our newest model, Sonnet 4.5. This is the best model in the world for real-world agents, coding, and computer use. Read our blog post here: Claude Sonnet 4.5 . Creating and editing files with Claude for Pro plans and mobile Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android. See this updated article for more information: Create and edit files with Claude . Claude in Chrome updates The remaining Max users on our waitlist were granted access to Claude…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Sonnet 4.5",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 29, 2025",
-  "summary": "Claude Sonnet 4.5 launch We released our newest model, Sonnet 4.5. This is the best model in the world for real-world agents, coding, and computer use. Read our blog post here: Claude Sonnet 4.5 . Creating and editing files with Claude for Pro plans and mobile Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android. See this updated article for more information: Create and edit files with Claude . Claude in Chrome updates The remaining Max users on our waitlist were granted access to Claude…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Sonnet 4.5 launch",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "September 29, 2025",
-  "summary": "Claude Sonnet 4.5 launch We released our newest model, Sonnet 4.5. This is the best model in the world for real-world agents, coding, and computer use. Read our blog post here: Claude Sonnet 4.5 . Creating and editing files with Claude for Pro plans and mobile Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android. See this updated article for more information: Create and edit files with Claude . Claude in Chrome updates The remaining Max users on our waitlist were granted access to Claude…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Show Claude exactly what you mean",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "October 15, 2025",
-  "summary": "Claude Haiku 4.5 launch We released our fastest, most cost-efficient model – Claude Haiku 4.5. Our latest small model matches Sonnet 4’s performance on coding, computer use, and agent tasks. Claude in Chrome updates Powered by Haiku 4.5: Claude in Chrome now defaults to Haiku 4.5 so it’s a faster, more responsive experience. You can always switch back to Sonnet 4.5. Claude handles image uploads for you: Give Claude an image and tell it where to upload, whether it’s an expense report, form attachment, or a picture upload. Show Claude exactly what you mean: Take a screenshot or drag to…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude handles image uploads for you",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "October 15, 2025",
-  "summary": "Claude Haiku 4.5 launch We released our fastest, most cost-efficient model – Claude Haiku 4.5. Our latest small model matches Sonnet 4’s performance on coding, computer use, and agent tasks. Claude in Chrome updates Powered by Haiku 4.5: Claude in Chrome now defaults to Haiku 4.5 so it’s a faster, more responsive experience. You can always switch back to Sonnet 4.5. Claude handles image uploads for you: Give Claude an image and tell it where to upload, whether it’s an expense report, form attachment, or a picture upload. Show Claude exactly what you mean: Take a screenshot or drag to…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Powered by Haiku 4.5",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "October 15, 2025",
-  "summary": "Claude Haiku 4.5 launch We released our fastest, most cost-efficient model – Claude Haiku 4.5. Our latest small model matches Sonnet 4’s performance on coding, computer use, and agent tasks. Claude in Chrome updates Powered by Haiku 4.5: Claude in Chrome now defaults to Haiku 4.5 so it’s a faster, more responsive experience. You can always switch back to Sonnet 4.5. Claude handles image uploads for you: Give Claude an image and tell it where to upload, whether it’s an expense report, form attachment, or a picture upload. Show Claude exactly what you mean: Take a screenshot or drag to…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Haiku 4.5 launch",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "October 15, 2025",
-  "summary": "Claude Haiku 4.5 launch We released our fastest, most cost-efficient model – Claude Haiku 4.5. Our latest small model matches Sonnet 4’s performance on coding, computer use, and agent tasks. Claude in Chrome updates Powered by Haiku 4.5: Claude in Chrome now defaults to Haiku 4.5 so it’s a faster, more responsive experience. You can always switch back to Sonnet 4.5. Claude handles image uploads for you: Give Claude an image and tell it where to upload, whether it’s an expense report, form attachment, or a picture upload. Show Claude exactly what you mean: Take a screenshot or drag to…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude’s memory on Max and Pro plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "October 23, 2025",
-  "summary": "Claude’s memory on Max and Pro plans Max plan users can now access Claude’s memory capabilities. This feature will roll out to Pro plans gradually over the next two weeks.",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Model selection",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "November 24, 2025",
-  "summary": "Claude Opus 4.5 launch We released our most powerful frontier model to date. Read our blog post for more information: Introducing Claude Opus 4.5 . Claude for Excel beta release Claude for Excel is now available in beta to all Max, Team, and Enterprise users. We’ve added some additional capabilities, such as support for pivot tables, charts and file uploads, plus a shortcut to quickly open the full Claude app from Excel (ctrl+option+c). We've also made overall improvements to performance, speed, context management, and the general user experience. See Use Claude for Excel . Context window…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Follow a plan",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "November 24, 2025",
-  "summary": "Claude Opus 4.5 launch We released our most powerful frontier model to date. Read our blog post for more information: Introducing Claude Opus 4.5 . Claude for Excel beta release Claude for Excel is now available in beta to all Max, Team, and Enterprise users. We’ve added some additional capabilities, such as support for pivot tables, charts and file uploads, plus a shortcut to quickly open the full Claude app from Excel (ctrl+option+c). We've also made overall improvements to performance, speed, context management, and the general user experience. See Use Claude for Excel . Context window…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Scheduled tasks",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "November 24, 2025",
-  "summary": "Claude Opus 4.5 launch We released our most powerful frontier model to date. Read our blog post for more information: Introducing Claude Opus 4.5 . Claude for Excel beta release Claude for Excel is now available in beta to all Max, Team, and Enterprise users. We’ve added some additional capabilities, such as support for pivot tables, charts and file uploads, plus a shortcut to quickly open the full Claude app from Excel (ctrl+option+c). We've also made overall improvements to performance, speed, context management, and the general user experience. See Use Claude for Excel . Context window…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Understanding Usage and Length Limits",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "November 24, 2025",
-  "summary": "Claude Opus 4.5 launch We released our most powerful frontier model to date. Read our blog post for more information: Introducing Claude Opus 4.5 . Claude for Excel beta release Claude for Excel is now available in beta to all Max, Team, and Enterprise users. We’ve added some additional capabilities, such as support for pivot tables, charts and file uploads, plus a shortcut to quickly open the full Claude app from Excel (ctrl+option+c). We've also made overall improvements to performance, speed, context management, and the general user experience. See Use Claude for Excel . Context window…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Context window compaction",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "November 24, 2025",
-  "summary": "Claude Opus 4.5 launch We released our most powerful frontier model to date. Read our blog post for more information: Introducing Claude Opus 4.5 . Claude for Excel beta release Claude for Excel is now available in beta to all Max, Team, and Enterprise users. We’ve added some additional capabilities, such as support for pivot tables, charts and file uploads, plus a shortcut to quickly open the full Claude app from Excel (ctrl+option+c). We've also made overall improvements to performance, speed, context management, and the general user experience. See Use Claude for Excel . Context window…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Use Claude for Excel",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "November 24, 2025",
-  "summary": "Claude Opus 4.5 launch We released our most powerful frontier model to date. Read our blog post for more information: Introducing Claude Opus 4.5 . Claude for Excel beta release Claude for Excel is now available in beta to all Max, Team, and Enterprise users. We’ve added some additional capabilities, such as support for pivot tables, charts and file uploads, plus a shortcut to quickly open the full Claude app from Excel (ctrl+option+c). We've also made overall improvements to performance, speed, context management, and the general user experience. See Use Claude for Excel . Context window…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude for Excel beta release",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "November 24, 2025",
-  "summary": "Claude Opus 4.5 launch We released our most powerful frontier model to date. Read our blog post for more information: Introducing Claude Opus 4.5 . Claude for Excel beta release Claude for Excel is now available in beta to all Max, Team, and Enterprise users. We’ve added some additional capabilities, such as support for pivot tables, charts and file uploads, plus a shortcut to quickly open the full Claude app from Excel (ctrl+option+c). We've also made overall improvements to performance, speed, context management, and the general user experience. See Use Claude for Excel . Context window…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Introducing Claude Opus 4.5",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "November 24, 2025",
-  "summary": "Claude Opus 4.5 launch We released our most powerful frontier model to date. Read our blog post for more information: Introducing Claude Opus 4.5 . Claude for Excel beta release Claude for Excel is now available in beta to all Max, Team, and Enterprise users. We’ve added some additional capabilities, such as support for pivot tables, charts and file uploads, plus a shortcut to quickly open the full Claude app from Excel (ctrl+option+c). We've also made overall improvements to performance, speed, context management, and the general user experience. See Use Claude for Excel . Context window…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Opus 4.5 launch",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "November 24, 2025",
-  "summary": "Claude Opus 4.5 launch We released our most powerful frontier model to date. Read our blog post for more information: Introducing Claude Opus 4.5 . Claude for Excel beta release Claude for Excel is now available in beta to all Max, Team, and Enterprise users. We’ve added some additional capabilities, such as support for pivot tables, charts and file uploads, plus a shortcut to quickly open the full Claude app from Excel (ctrl+option+c). We've also made overall improvements to performance, speed, context management, and the general user experience. See Use Claude for Excel . Context window…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Admin controls for Team and Enterprise",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "December 18, 2025",
-  "summary": "Skills for organizations, partners, and the ecosystem In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans , a directory of partner-built skills, and an open standard ( Agent Skills ) so skills work across AI platforms. Claude in Chrome updates Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans. Claude Code integration: Build in your terminal with Claude Code, then…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Console logs",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "December 18, 2025",
-  "summary": "Skills for organizations, partners, and the ecosystem In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans , a directory of partner-built skills, and an open standard ( Agent Skills ) so skills work across AI platforms. Claude in Chrome updates Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans. Claude Code integration: Build in your terminal with Claude Code, then…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Record a workflow",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "December 18, 2025",
-  "summary": "Skills for organizations, partners, and the ecosystem In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans , a directory of partner-built skills, and an open standard ( Agent Skills ) so skills work across AI platforms. Claude in Chrome updates Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans. Claude Code integration: Build in your terminal with Claude Code, then…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Control browser actions from Claude Desktop",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "December 18, 2025",
-  "summary": "Skills for organizations, partners, and the ecosystem In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans , a directory of partner-built skills, and an open standard ( Agent Skills ) so skills work across AI platforms. Claude in Chrome updates Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans. Claude Code integration: Build in your terminal with Claude Code, then…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Code integration",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "December 18, 2025",
-  "summary": "Skills for organizations, partners, and the ecosystem In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans , a directory of partner-built skills, and an open standard ( Agent Skills ) so skills work across AI platforms. Claude in Chrome updates Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans. Claude Code integration: Build in your terminal with Claude Code, then…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude in Chrome updates",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "December 18, 2025",
-  "summary": "Skills for organizations, partners, and the ecosystem In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans , a directory of partner-built skills, and an open standard ( Agent Skills ) so skills work across AI platforms. Claude in Chrome updates Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans. Claude Code integration: Build in your terminal with Claude Code, then…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Agent Skills",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "December 18, 2025",
-  "summary": "Skills for organizations, partners, and the ecosystem In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans , a directory of partner-built skills, and an open standard ( Agent Skills ) so skills work across AI platforms. Claude in Chrome updates Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans. Claude Code integration: Build in your terminal with Claude Code, then…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "directory",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "December 18, 2025",
-  "summary": "Skills for organizations, partners, and the ecosystem In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans , a directory of partner-built skills, and an open standard ( Agent Skills ) so skills work across AI platforms. Claude in Chrome updates Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans. Claude Code integration: Build in your terminal with Claude Code, then…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "organization-wide management for Team and Enterprise plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "December 18, 2025",
-  "summary": "Skills for organizations, partners, and the ecosystem In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans , a directory of partner-built skills, and an open standard ( Agent Skills ) so skills work across AI platforms. Claude in Chrome updates Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans. Claude Code integration: Build in your terminal with Claude Code, then…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Skills for organizations, partners, and the ecosystem",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "December 18, 2025",
-  "summary": "Skills for organizations, partners, and the ecosystem In October, we introduced skills—a way to teach Claude repeatable workflows tailored to how you work. Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans , a directory of partner-built skills, and an open standard ( Agent Skills ) so skills work across AI platforms. Claude in Chrome updates Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans. Claude Code integration: Build in your terminal with Claude Code, then…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Using Claude with Android Apps",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "January 12, 2026",
-  "summary": "Cowork research preview on Claude Desktop (macOS only) for Max plans Cowork brings Claude Code's agentic capabilities to the Claude desktop app for knowledge work beyond coding. It runs locally on your computer in an isolated VM, enabling direct access to local files and MCP integrations. Refer to this article to learn more: Getting started with Cowork . Health and fitness data on Claude Mobile Claude can now read and analyze your health and fitness data on iOS and Android. Ask Claude about your activity patterns, workout trends, sleep quality, and more—Claude will provide insights and…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Using Claude with iOS Apps",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "January 12, 2026",
-  "summary": "Cowork research preview on Claude Desktop (macOS only) for Max plans Cowork brings Claude Code's agentic capabilities to the Claude desktop app for knowledge work beyond coding. It runs locally on your computer in an isolated VM, enabling direct access to local files and MCP integrations. Refer to this article to learn more: Getting started with Cowork . Health and fitness data on Claude Mobile Claude can now read and analyze your health and fitness data on iOS and Android. Ask Claude about your activity patterns, workout trends, sleep quality, and more—Claude will provide insights and…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Health and fitness data on Claude Mobile",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "January 12, 2026",
-  "summary": "Cowork research preview on Claude Desktop (macOS only) for Max plans Cowork brings Claude Code's agentic capabilities to the Claude desktop app for knowledge work beyond coding. It runs locally on your computer in an isolated VM, enabling direct access to local files and MCP integrations. Refer to this article to learn more: Getting started with Cowork . Health and fitness data on Claude Mobile Claude can now read and analyze your health and fitness data on iOS and Android. Ask Claude about your activity patterns, workout trends, sleep quality, and more—Claude will provide insights and…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Getting started with Cowork",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "January 12, 2026",
-  "summary": "Cowork research preview on Claude Desktop (macOS only) for Max plans Cowork brings Claude Code's agentic capabilities to the Claude desktop app for knowledge work beyond coding. It runs locally on your computer in an isolated VM, enabling direct access to local files and MCP integrations. Refer to this article to learn more: Getting started with Cowork . Health and fitness data on Claude Mobile Claude can now read and analyze your health and fitness data on iOS and Android. Ask Claude about your activity patterns, workout trends, sleep quality, and more—Claude will provide insights and…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Cowork research preview on Claude Desktop (macOS only) for Max plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "January 12, 2026",
-  "summary": "Cowork research preview on Claude Desktop (macOS only) for Max plans Cowork brings Claude Code's agentic capabilities to the Claude desktop app for knowledge work beyond coding. It runs locally on your computer in an isolated VM, enabling direct access to local files and MCP integrations. Refer to this article to learn more: Getting started with Cowork . Health and fitness data on Claude Mobile Claude can now read and analyze your health and fitness data on iOS and Android. Ask Claude about your activity patterns, workout trends, sleep quality, and more—Claude will provide insights and…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Adapting to new model personas after deprecations",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "January 16, 2026",
-  "summary": "Cowork research preview expanded to Pro plans Cowork is now available to Pro plan users on Claude Desktop (macOS only). Claude Code access added to Team plan Standard seats We’re now including Claude Code access with every Team plan standard seat. Refer to this article for more information: Purchasing and managing seats on Team plans . Opus 4 and 4.1 deprecated from Claude and Claude Code We’ve removed Claude Opus 4 and 4.1 from the Claude model selector and Claude Code. Refer to this article for further details and recommendations: Adapting to new model personas after deprecations .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Opus 4 and 4.1 deprecated from Claude and Claude Code",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "January 16, 2026",
-  "summary": "Cowork research preview expanded to Pro plans Cowork is now available to Pro plan users on Claude Desktop (macOS only). Claude Code access added to Team plan Standard seats We’re now including Claude Code access with every Team plan standard seat. Refer to this article for more information: Purchasing and managing seats on Team plans . Opus 4 and 4.1 deprecated from Claude and Claude Code We’ve removed Claude Opus 4 and 4.1 from the Claude model selector and Claude Code. Refer to this article for further details and recommendations: Adapting to new model personas after deprecations .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Purchasing and managing seats on Team plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "January 16, 2026",
-  "summary": "Cowork research preview expanded to Pro plans Cowork is now available to Pro plan users on Claude Desktop (macOS only). Claude Code access added to Team plan Standard seats We’re now including Claude Code access with every Team plan standard seat. Refer to this article for more information: Purchasing and managing seats on Team plans . Opus 4 and 4.1 deprecated from Claude and Claude Code We’ve removed Claude Opus 4 and 4.1 from the Claude model selector and Claude Code. Refer to this article for further details and recommendations: Adapting to new model personas after deprecations .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Code access added to Team plan Standard seats",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "January 16, 2026",
-  "summary": "Cowork research preview expanded to Pro plans Cowork is now available to Pro plan users on Claude Desktop (macOS only). Claude Code access added to Team plan Standard seats We’re now including Claude Code access with every Team plan standard seat. Refer to this article for more information: Purchasing and managing seats on Team plans . Opus 4 and 4.1 deprecated from Claude and Claude Code We’ve removed Claude Opus 4 and 4.1 from the Claude model selector and Claude Code. Refer to this article for further details and recommendations: Adapting to new model personas after deprecations .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Cowork research preview expanded to Pro plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "January 16, 2026",
-  "summary": "Cowork research preview expanded to Pro plans Cowork is now available to Pro plan users on Claude Desktop (macOS only). Claude Code access added to Team plan Standard seats We’re now including Claude Code access with every Team plan standard seat. Refer to this article for more information: Purchasing and managing seats on Team plans . Opus 4 and 4.1 deprecated from Claude and Claude Code We’ve removed Claude Opus 4 and 4.1 from the Claude model selector and Claude Code. Refer to this article for further details and recommendations: Adapting to new model personas after deprecations .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Using Claude for Excel",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 5, 2026",
-  "summary": "Claude Opus 4.6 launch We’ve upgraded our smartest model and improved its coding skills. Read our blog post for more information: Introducing Claude Opus 4.6 . Introducing Claude for PowerPoint Claude is now available as an add-in for PowerPoint. Read more here: Use Claude for PowerPoint . Claude for Excel improvements We’ve updated Claude for Excel so it uses Opus 4.6 and supports native Excel operations such as pivot table editing and conditional formatting. See our updated article for more information: Using Claude for Excel .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude for Excel improvements",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 5, 2026",
-  "summary": "Claude Opus 4.6 launch We’ve upgraded our smartest model and improved its coding skills. Read our blog post for more information: Introducing Claude Opus 4.6 . Introducing Claude for PowerPoint Claude is now available as an add-in for PowerPoint. Read more here: Use Claude for PowerPoint . Claude for Excel improvements We’ve updated Claude for Excel so it uses Opus 4.6 and supports native Excel operations such as pivot table editing and conditional formatting. See our updated article for more information: Using Claude for Excel .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Use Claude for PowerPoint",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 5, 2026",
-  "summary": "Claude Opus 4.6 launch We’ve upgraded our smartest model and improved its coding skills. Read our blog post for more information: Introducing Claude Opus 4.6 . Introducing Claude for PowerPoint Claude is now available as an add-in for PowerPoint. Read more here: Use Claude for PowerPoint . Claude for Excel improvements We’ve updated Claude for Excel so it uses Opus 4.6 and supports native Excel operations such as pivot table editing and conditional formatting. See our updated article for more information: Using Claude for Excel .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Introducing Claude for PowerPoint",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 5, 2026",
-  "summary": "Claude Opus 4.6 launch We’ve upgraded our smartest model and improved its coding skills. Read our blog post for more information: Introducing Claude Opus 4.6 . Introducing Claude for PowerPoint Claude is now available as an add-in for PowerPoint. Read more here: Use Claude for PowerPoint . Claude for Excel improvements We’ve updated Claude for Excel so it uses Opus 4.6 and supports native Excel operations such as pivot table editing and conditional formatting. See our updated article for more information: Using Claude for Excel .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Introducing Claude Opus 4.6",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 5, 2026",
-  "summary": "Claude Opus 4.6 launch We’ve upgraded our smartest model and improved its coding skills. Read our blog post for more information: Introducing Claude Opus 4.6 . Introducing Claude for PowerPoint Claude is now available as an add-in for PowerPoint. Read more here: Use Claude for PowerPoint . Claude for Excel improvements We’ve updated Claude for Excel so it uses Opus 4.6 and supports native Excel operations such as pivot table editing and conditional formatting. See our updated article for more information: Using Claude for Excel .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Opus 4.6 launch",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 5, 2026",
-  "summary": "Claude Opus 4.6 launch We’ve upgraded our smartest model and improved its coding skills. Read our blog post for more information: Introducing Claude Opus 4.6 . Introducing Claude for PowerPoint Claude is now available as an add-in for PowerPoint. Read more here: Use Claude for PowerPoint . Claude for Excel improvements We’ve updated Claude for Excel so it uses Opus 4.6 and supports native Excel operations such as pivot table editing and conditional formatting. See our updated article for more information: Using Claude for Excel .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "What is the Enterprise plan?",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 12, 2026",
-  "summary": "Self-serve Enterprise plans Previously, Enterprise plans were only available to customers working with our Sales team. Now, any organization can purchase an Enterprise plan directly on our website with no Sales conversation required. Self-serve Enterprise plans have a single seat type that includes access to Claude, Claude Code, and Cowork. For more information, refer to our blog post or What is the Enterprise plan?",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "our blog post",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 12, 2026",
-  "summary": "Self-serve Enterprise plans Previously, Enterprise plans were only available to customers working with our Sales team. Now, any organization can purchase an Enterprise plan directly on our website with no Sales conversation required. Self-serve Enterprise plans have a single seat type that includes access to Claude, Claude Code, and Cowork. For more information, refer to our blog post or What is the Enterprise plan?",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Self-serve Enterprise plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 12, 2026",
-  "summary": "Self-serve Enterprise plans Previously, Enterprise plans were only available to customers working with our Sales team. Now, any organization can purchase an Enterprise plan directly on our website with no Sales conversation required. Self-serve Enterprise plans have a single seat type that includes access to Claude, Claude Code, and Cowork. For more information, refer to our blog post or What is the Enterprise plan?",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Analytics API for Enterprise plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 13, 2026",
-  "summary": "Analytics API for Enterprise plans The Enterprise Analytics API provides programmatic access to usage and engagement data for Claude and Claude Code Remote usage within your organization. Data is aggregated per organization, per day, and each endpoint returns a snapshot for a single date that you specify. For more information, see Analytics APIs .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Introducing Claude Sonnet 4.6",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 17, 2026",
-  "summary": "Claude Sonnet 4.6 launch We launched our most capable Sonnet model yet, with a full upgrade of the model’s skills across coding, computer use, long-context reasoning, agent planning, knowledge work, and design. Sonnet 4.6 also features a 1M token context window in beta. Read our blog post for more information: Introducing Claude Sonnet 4.6 .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Sonnet 4.6 launch",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 17, 2026",
-  "summary": "Claude Sonnet 4.6 launch We launched our most capable Sonnet model yet, with a full upgrade of the model’s skills across coding, computer use, long-context reasoning, agent planning, knowledge work, and design. Sonnet 4.6 also features a 1M token context window in beta. Read our blog post for more information: Introducing Claude Sonnet 4.6 .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Use plugins in Cowork",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 24, 2026",
-  "summary": "Cowork plugins and admin controls We launched a new plugin marketplace and admin controls for Team and Enterprise plans. For more information, refer to these articles: Manage Cowork plugins for your organization Use plugins in Cowork",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Manage Cowork plugins for your organization",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 24, 2026",
-  "summary": "Cowork plugins and admin controls We launched a new plugin marketplace and admin controls for Team and Enterprise plans. For more information, refer to these articles: Manage Cowork plugins for your organization Use plugins in Cowork",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Cowork plugins and admin controls",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 24, 2026",
-  "summary": "Cowork plugins and admin controls We launched a new plugin marketplace and admin controls for Team and Enterprise plans. For more information, refer to these articles: Manage Cowork plugins for your organization Use plugins in Cowork",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Schedule recurring tasks in Cowork",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 25, 2026",
-  "summary": "Scheduled tasks in Cowork We introduced the ability to create and schedule both recurring and on-demand tasks in Cowork, as well as a new Customize section in Claude Desktop that groups skills, plugins, and connectors in one place. For more information, see Schedule recurring tasks in Cowork .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Scheduled tasks in Cowork",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "February 25, 2026",
-  "summary": "Scheduled tasks in Cowork We introduced the ability to create and schedule both recurring and on-demand tasks in Cowork, as well as a new Customize section in Claude Desktop that groups skills, plugins, and connectors in one place. For more information, see Schedule recurring tasks in Cowork .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Import and export your memory from Claude",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "March 2, 2026",
-  "summary": "Memory for free users Memory from chat history is now available for all Claude users, including free users. For more information, refer to the following articles: Use Claude’s chat search and memory to build on previous context Import and export your memory from Claude",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Memory for free users",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "March 2, 2026",
-  "summary": "Memory for free users Memory from chat history is now available for all Claude users, including free users. For more information, refer to the following articles: Use Claude’s chat search and memory to build on previous context Import and export your memory from Claude",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Use Claude for Excel and PowerPoint with an LLM gateway",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "March 11, 2026",
-  "summary": "Work across Excel and PowerPoint We’ve improved our Claude for Excel and Claude for PowerPoint add-ins. They can now share the full context of your conversation, so every action Claude takes in one application is informed by everything that’s happened in the other. We also added support for skills in the add-ins, and the ability for Amazon Bedrock, Google Cloud’s Vertex AI, or Microsoft Foundry users to connect to them via an LLM gateway. For more information, refer to the following articles: Work across Excel and PowerPoint Use Claude for Excel and PowerPoint with an LLM gateway",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Work across Excel and PowerPoint",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "March 11, 2026",
-  "summary": "Work across Excel and PowerPoint We’ve improved our Claude for Excel and Claude for PowerPoint add-ins. They can now share the full context of your conversation, so every action Claude takes in one application is informed by everything that’s happened in the other. We also added support for skills in the add-ins, and the ability for Amazon Bedrock, Google Cloud’s Vertex AI, or Microsoft Foundry users to connect to them via an LLM gateway. For more information, refer to the following articles: Work across Excel and PowerPoint Use Claude for Excel and PowerPoint with an LLM gateway",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Custom visuals in chat",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "March 12, 2026",
-  "summary": "Claude creates interactive charts, diagrams and visualizations Claude can now create custom charts, diagrams and other visualizations in-line in its responses. For more information, see Custom visuals in chat .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude creates interactive charts, diagrams and visualizations",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "March 12, 2026",
-  "summary": "Claude creates interactive charts, diagrams and visualizations Claude can now create custom charts, diagrams and other visualizations in-line in its responses. For more information, see Custom visuals in chat .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Assign tasks to Claude from anywhere in Cowork",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "March 17, 2026",
-  "summary": "Control Cowork from your phone with a persistent thread (research preview for Pro/Max) Users on Pro and Max plans can access a persistent agent thread via Claude Desktop or Claude for iOS/Android to manage tasks in Cowork. We're rolling this out to Max plans starting today, and Pro plans over the next two days. For more information, see Assign tasks to Claude from anywhere in Cowork .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Control Cowork from your phone with a persistent thread (research preview for Pro/Max)",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "March 17, 2026",
-  "summary": "Control Cowork from your phone with a persistent thread (research preview for Pro/Max) Users on Pro and Max plans can access a persistent agent thread via Claude Desktop or Claude for iOS/Android to manage tasks in Cowork. We're rolling this out to Max plans starting today, and Pro plans over the next two days. For more information, see Assign tasks to Claude from anywhere in Cowork .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Put Claude to work on your computer",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "March 23, 2026",
-  "summary": "Computer use research preview in Cowork and Claude Code + Dispatch improvements Users on Pro and Max plans can give Claude access to computer use. Claude can open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required. Claude’s new computer use capability makes Dispatch even more helpful by allowing it to use your computer on your behalf while you’re away. For more information, see Let Claude use your computer in Cowork or our blog post: Put Claude to work on your computer .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Let Claude use your computer in Cowork",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "March 23, 2026",
-  "summary": "Computer use research preview in Cowork and Claude Code + Dispatch improvements Users on Pro and Max plans can give Claude access to computer use. Claude can open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required. Claude’s new computer use capability makes Dispatch even more helpful by allowing it to use your computer on your behalf while you’re away. For more information, see Let Claude use your computer in Cowork or our blog post: Put Claude to work on your computer .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Computer use research preview in Cowork and Claude Code + Dispatch improvements",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "March 23, 2026",
-  "summary": "Computer use research preview in Cowork and Claude Code + Dispatch improvements Users on Pro and Max plans can give Claude access to computer use. Claude can open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required. Claude’s new computer use capability makes Dispatch even more helpful by allowing it to use your computer on your behalf while you’re away. For more information, see Let Claude use your computer in Cowork or our blog post: Put Claude to work on your computer .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Use interactive connectors in Claude",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "March 25, 2026",
-  "summary": "Interactive apps in Claude for iOS and Android The Claude mobile app can now connect to fully interactive apps. Pull up live charts, sketch diagrams, and build shareable assets, all rendered visually right in your conversation. For more information, see Use interactive connectors in Claude .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Interactive apps in Claude for iOS and Android",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "March 25, 2026",
-  "summary": "Interactive apps in Claude for iOS and Android The Claude mobile app can now connect to fully interactive apps. Pull up live charts, sketch diagrams, and build shareable assets, all rendered visually right in your conversation. For more information, see Use interactive connectors in Claude .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "managing custom roles",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 9, 2026",
-  "summary": "Claude Cowork generally available Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app. With this, we’re expanding Claude Cowork with new capabilities: Claude Cowork in the Analytics API. For more information, see Analytics APIs . Usage analytics for Claude Cowork. For more information, see View usage analytics for Team and Enterprise plans . Claude Cowork OpenTelemetry support. For more information, see Monitor Claude Cowork activity with OpenTelemetry . Role-based access controls for Enterprise plans Admins can now organize users into groups,…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "managing group spend limit",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 9, 2026",
-  "summary": "Claude Cowork generally available Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app. With this, we’re expanding Claude Cowork with new capabilities: Claude Cowork in the Analytics API. For more information, see Analytics APIs . Usage analytics for Claude Cowork. For more information, see View usage analytics for Team and Enterprise plans . Claude Cowork OpenTelemetry support. For more information, see Monitor Claude Cowork activity with OpenTelemetry . Role-based access controls for Enterprise plans Admins can now organize users into groups,…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "setting up role-based permissions",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 9, 2026",
-  "summary": "Claude Cowork generally available Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app. With this, we’re expanding Claude Cowork with new capabilities: Claude Cowork in the Analytics API. For more information, see Analytics APIs . Usage analytics for Claude Cowork. For more information, see View usage analytics for Team and Enterprise plans . Claude Cowork OpenTelemetry support. For more information, see Monitor Claude Cowork activity with OpenTelemetry . Role-based access controls for Enterprise plans Admins can now organize users into groups,…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Role-based access controls for Enterprise plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 9, 2026",
-  "summary": "Claude Cowork generally available Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app. With this, we’re expanding Claude Cowork with new capabilities: Claude Cowork in the Analytics API. For more information, see Analytics APIs . Usage analytics for Claude Cowork. For more information, see View usage analytics for Team and Enterprise plans . Claude Cowork OpenTelemetry support. For more information, see Monitor Claude Cowork activity with OpenTelemetry . Role-based access controls for Enterprise plans Admins can now organize users into groups,…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Monitor Claude Cowork activity with OpenTelemetry",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 9, 2026",
-  "summary": "Claude Cowork generally available Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app. With this, we’re expanding Claude Cowork with new capabilities: Claude Cowork in the Analytics API. For more information, see Analytics APIs . Usage analytics for Claude Cowork. For more information, see View usage analytics for Team and Enterprise plans . Claude Cowork OpenTelemetry support. For more information, see Monitor Claude Cowork activity with OpenTelemetry . Role-based access controls for Enterprise plans Admins can now organize users into groups,…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Cowork OpenTelemetry support.",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 9, 2026",
-  "summary": "Claude Cowork generally available Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app. With this, we’re expanding Claude Cowork with new capabilities: Claude Cowork in the Analytics API. For more information, see Analytics APIs . Usage analytics for Claude Cowork. For more information, see View usage analytics for Team and Enterprise plans . Claude Cowork OpenTelemetry support. For more information, see Monitor Claude Cowork activity with OpenTelemetry . Role-based access controls for Enterprise plans Admins can now organize users into groups,…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "View usage analytics for Team and Enterprise plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 9, 2026",
-  "summary": "Claude Cowork generally available Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app. With this, we’re expanding Claude Cowork with new capabilities: Claude Cowork in the Analytics API. For more information, see Analytics APIs . Usage analytics for Claude Cowork. For more information, see View usage analytics for Team and Enterprise plans . Claude Cowork OpenTelemetry support. For more information, see Monitor Claude Cowork activity with OpenTelemetry . Role-based access controls for Enterprise plans Admins can now organize users into groups,…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Usage analytics for Claude Cowork.",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 9, 2026",
-  "summary": "Claude Cowork generally available Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app. With this, we’re expanding Claude Cowork with new capabilities: Claude Cowork in the Analytics API. For more information, see Analytics APIs . Usage analytics for Claude Cowork. For more information, see View usage analytics for Team and Enterprise plans . Claude Cowork OpenTelemetry support. For more information, see Monitor Claude Cowork activity with OpenTelemetry . Role-based access controls for Enterprise plans Admins can now organize users into groups,…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Analytics APIs",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 9, 2026",
-  "summary": "Claude Cowork generally available Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app. With this, we’re expanding Claude Cowork with new capabilities: Claude Cowork in the Analytics API. For more information, see Analytics APIs . Usage analytics for Claude Cowork. For more information, see View usage analytics for Team and Enterprise plans . Claude Cowork OpenTelemetry support. For more information, see Monitor Claude Cowork activity with OpenTelemetry . Role-based access controls for Enterprise plans Admins can now organize users into groups,…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Cowork in the Analytics API.",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 9, 2026",
-  "summary": "Claude Cowork generally available Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app. With this, we’re expanding Claude Cowork with new capabilities: Claude Cowork in the Analytics API. For more information, see Analytics APIs . Usage analytics for Claude Cowork. For more information, see View usage analytics for Team and Enterprise plans . Claude Cowork OpenTelemetry support. For more information, see Monitor Claude Cowork activity with OpenTelemetry . Role-based access controls for Enterprise plans Admins can now organize users into groups,…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Cowork generally available",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 9, 2026",
-  "summary": "Claude Cowork generally available Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app. With this, we’re expanding Claude Cowork with new capabilities: Claude Cowork in the Analytics API. For more information, see Analytics APIs . Usage analytics for Claude Cowork. For more information, see View usage analytics for Team and Enterprise plans . Claude Cowork OpenTelemetry support. For more information, see Monitor Claude Cowork activity with OpenTelemetry . Role-based access controls for Enterprise plans Admins can now organize users into groups,…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Introducing Claude Opus 4.7",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 16, 2026",
-  "summary": "Claude Opus 4.7 launch Our latest model, Claude Opus 4.7, is now generally available. Opus 4.7 shows improvements in software engineering and complex, long-running coding tasks, as well as better vision, allowing it to see images in higher resolution. For more information, see our blog post: Introducing Claude Opus 4.7 .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Opus 4.7 launch",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 16, 2026",
-  "summary": "Claude Opus 4.7 launch Our latest model, Claude Opus 4.7, is now generally available. Opus 4.7 shows improvements in software engineering and complex, long-running coding tasks, as well as better vision, allowing it to see images in higher resolution. For more information, see our blog post: Introducing Claude Opus 4.7 .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Get started with Claude Design",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 17, 2026",
-  "summary": "Claude Design by Anthropic Labs With Opus 4.7, we also launched Claude Design, a new Anthropic Labs product that lets you collaborate with Claude to create visual outputs like designs, prototypes, slides, and one-pagers. For more information, see Get started with Claude Design .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Anthropic Labs",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 17, 2026",
-  "summary": "Claude Design by Anthropic Labs With Opus 4.7, we also launched Claude Design, a new Anthropic Labs product that lets you collaborate with Claude to create visual outputs like designs, prototypes, slides, and one-pagers. For more information, see Get started with Claude Design .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Design by Anthropic Labs",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "April 17, 2026",
-  "summary": "Claude Design by Anthropic Labs With Opus 4.7, we also launched Claude Design, a new Anthropic Labs product that lets you collaborate with Claude to create visual outputs like designs, prototypes, slides, and one-pagers. For more information, see Get started with Claude Design .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "get started with Claude Compliance API integrations",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "May 21, 2026",
-  "summary": "Claude now works with more security and compliance tools We introduced Claude Compliance API integrations with notable security and compliance tools. Now IT and security teams can govern Claude across our platform and suite of products, the same way they govern other applications in their stack. Learn how to get started with Claude Compliance API integrations .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude now works with more security and compliance tools",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "May 21, 2026",
-  "summary": "Claude now works with more security and compliance tools We introduced Claude Compliance API integrations with notable security and compliance tools. Now IT and security teams can govern Claude across our platform and suite of products, the same way they govern other applications in their stack. Learn how to get started with Claude Compliance API integrations .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Enterprise plans can manage connector access with custom roles",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "May 28, 2026",
-  "summary": "Claude Opus 4.8 launch We’ve upgraded Claude Opus to a new version. Claude Opus 4.8 shows improvements over Opus 4.7 in coding, agentic skills, reasoning, and practical knowledge work tasks. For more information, see our blog post: Introducing Claude Opus 4.8 . Enterprise plans can manage connector access with custom roles We added connector permissions to extend the existing custom roles framework and allow administrators to control which connectors, and which individual tools on those connectors, are available to each custom role. For more information, see Manage custom roles on Enterprise…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Introducing Claude Opus 4.8",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "May 28, 2026",
-  "summary": "Claude Opus 4.8 launch We’ve upgraded Claude Opus to a new version. Claude Opus 4.8 shows improvements over Opus 4.7 in coding, agentic skills, reasoning, and practical knowledge work tasks. For more information, see our blog post: Introducing Claude Opus 4.8 . Enterprise plans can manage connector access with custom roles We added connector permissions to extend the existing custom roles framework and allow administrators to control which connectors, and which individual tools on those connectors, are available to each custom role. For more information, see Manage custom roles on Enterprise…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Opus 4.8 launch",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "May 28, 2026",
-  "summary": "Claude Opus 4.8 launch We’ve upgraded Claude Opus to a new version. Claude Opus 4.8 shows improvements over Opus 4.7 in coding, agentic skills, reasoning, and practical knowledge work tasks. For more information, see our blog post: Introducing Claude Opus 4.8 . Enterprise plans can manage connector access with custom roles We added connector permissions to extend the existing custom roles framework and allow administrators to control which connectors, and which individual tools on those connectors, are available to each custom role. For more information, see Manage custom roles on Enterprise…",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Manage custom roles on Enterprise plans",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "June 2, 2026",
-  "summary": "Enterprise plans can manage admin permissions with custom roles We extended the existing custom roles framework by adding admin permissions. Admin permissions give members access to specific administrative areas, like billing or privacy, without the need to make them Owners. For more information, see Manage custom roles on Enterprise plans .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Enterprise plans can manage admin permissions with custom roles",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "June 2, 2026",
-  "summary": "Enterprise plans can manage admin permissions with custom roles We extended the existing custom roles framework by adding admin permissions. Admin permissions give members access to specific administrative areas, like billing or privacy, without the need to make them Owners. For more information, see Manage custom roles on Enterprise plans .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Fable 5 and Claude Mythos 5",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "June 9, 2026",
-  "summary": "Claude Fable 5 launch We launched Claude Fable 5, a Mythos-class model that we’ve made safe for general use. For more information, see our blog post: Claude Fable 5 and Claude Mythos 5 .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Claude Fable 5 launch",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "June 9, 2026",
-  "summary": "Claude Fable 5 launch We launched Claude Fable 5, a Mythos-class model that we’ve made safe for general use. For more information, see our blog post: Claude Fable 5 and Claude Mythos 5 .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Work with artifacts",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "June 12, 2026",
-  "summary": "Access to Claude Fable 5 and Claude Mythos 5 suspended We've suspended access to Claude Fable 5 and Claude Mythos 5. We aim to return access as quickly as we can. See our statement for more information. Edit Claude’s drafts in place When Claude writes a draft in chat or Claude Cowork (a report, a plan, a brief), it opens right beside your chat. Highlight the part you want changed, type the change, and Claude makes the edit right where you marked it. No switching apps, no re-describing paragraphs in chat. For more information, see Work with artifacts .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Edit Claude’s drafts in place",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "June 12, 2026",
-  "summary": "Access to Claude Fable 5 and Claude Mythos 5 suspended We've suspended access to Claude Fable 5 and Claude Mythos 5. We aim to return access as quickly as we can. See our statement for more information. Edit Claude’s drafts in place When Claude writes a draft in chat or Claude Cowork (a report, a plan, a brief), it opens right beside your chat. Highlight the part you want changed, type the change, and Claude makes the edit right where you marked it. No switching apps, no re-describing paragraphs in chat. For more information, see Work with artifacts .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "our statement",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "June 12, 2026",
-  "summary": "Access to Claude Fable 5 and Claude Mythos 5 suspended We've suspended access to Claude Fable 5 and Claude Mythos 5. We aim to return access as quickly as we can. See our statement for more information. Edit Claude’s drafts in place When Claude writes a draft in chat or Claude Cowork (a report, a plan, a brief), it opens right beside your chat. Highlight the part you want changed, type the change, and Claude makes the edit right where you marked it. No switching apps, no re-describing paragraphs in chat. For more information, see Work with artifacts .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Access to Claude Fable 5 and Claude Mythos 5 suspended",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "June 12, 2026",
-  "summary": "Access to Claude Fable 5 and Claude Mythos 5 suspended We've suspended access to Claude Fable 5 and Claude Mythos 5. We aim to return access as quickly as we can. See our statement for more information. Edit Claude’s drafts in place When Claude writes a draft in chat or Claude Cowork (a report, a plan, a brief), it opens right beside your chat. Highlight the part you want changed, type the change, and Claude makes the edit right where you marked it. No switching apps, no re-describing paragraphs in chat. For more information, see Work with artifacts .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": true,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Introducing Claude Tag",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "June 23, 2026",
-  "summary": "Delegate work to Claude in Slack with Claude Tag Team and Enterprise plans can now tag Claude directly in Slack conversations and delegate tasks to it while they focus on other work. For more information, see our blog post: Introducing Claude Tag .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Delegate work to Claude in Slack with Claude Tag",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "June 23, 2026",
-  "summary": "Delegate work to Claude in Slack with Claude Tag Team and Enterprise plans can now tag Claude directly in Slack conversations and delegate tasks to it while they focus on other work. For more information, see our blog post: Introducing Claude Tag .",
-  "tags": [
-   "claude.ai"
-  ],
-  "hot": false,
-  "first_seen": "2026-11-30T19:36:42Z"
- },
- {
-  "source": "apps",
-  "title": "Trusted Devices",
-  "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "published": "June 25, 2026",
-  "summary": "Enable Trusted Devices for Remote Control Admins for Team and Enterprise plans can now require members to verify their device before viewing or steering local Claude Code sessions remotely. For more information, see Trusted Devices .",
-  "tags": [
-   "claude.ai"
+  "source": "platform",
+  "title": "We’ve launched a web search tool in the API, allowing Claude to access up-to-date information from the web. Learn more in Web search tool.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview",
+  "published": "May 7, 2025",
+  "summary": "We’ve launched a web search tool in the API, allowing Claude to access up-to-date information from the web. Learn more in Web search tool.",
+  "tags": [
+   "api"
   ],
   "hot": false,
   "first_seen": "2026-11-30T19:36:42Z"

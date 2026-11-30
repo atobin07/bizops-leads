@@ -6,16 +6,17 @@ appears, and turns each day's updates into a ready-to-post content pack.
 ## Daily content
 
 `daily.py` runs once a day (`.github/workflows/daily-content.yml`, 13:17 UTC). It takes
-every update `watch.py` found in the last 24 hours, has Claude (Opus 5.5, with web search
-to read the source pages) write a content pack, and saves it to `content/YYYY-MM-DD.md`:
+every update `watch.py` found in the last 24 hours and has Claude (Opus 5.5, reading the
+help pages first) write **short, plain-language posts for non-technical Claude users**,
+saved to `content/YYYY-MM-DD.md`.
 
-- Today's angle: the lead story and why it matters
-- X thread, LinkedIn post, 45–60s video script, newsletter section, 3 hooks to test
-- Sources
+- Claude picks the 1-3 updates that help everyday users and skips developer-only ones.
+- Each post covers: what's new, why it helps you, a prompt or steps to try it, who has
+  it, and a short version under 280 characters for X and Threads.
+- On days with nothing useful, it explains an existing Claude feature instead.
 
-On days with no news it writes a **feature spotlight** on an earlier notable feature it
-hasn't covered yet, so you never miss a day. Edit **`voice.md`** to set your voice,
-audience and formats.
+Everything about tone, audience, which updates count and the post format lives in
+**`voice.md`**, including an example post. Edit it to sound like you.
 
 ```bash
 pip install anthropic
