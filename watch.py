@@ -133,16 +133,15 @@ def src_apps() -> list[Item]:
 
 
 def src_code() -> list[Item]:
-    """Claude Code CHANGELOG.md, one item per version."""
+    """Claude Code CHANGELOG.md, one item per change, so nothing is summarized away."""
     md = fetch("https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md")
     items = []
-    for ver, body in _dated_markdown_sections(md, "##")[:40]:
-        bullets = re.findall(r"^-\s+(.+)$", body, flags=re.M)
-        summary = clip(" • ".join(bullets[:6]))
-        items.append(Item(
-            "code", f"Claude Code {ver}",
-            "https://code.claude.com/docs/en/changelog", "", summary, ["claude-code"],
-        ))
+    for ver, body in _dated_markdown_sections(md, "##")[:15]:
+        for b in re.findall(r"^-\s+(.+)$", body, flags=re.M):
+            items.append(Item(
+                "code", f"Claude Code {ver}: {clip(b, 140)}",
+                "https://code.claude.com/docs/en/changelog", ver, clip(b, 1200), ["claude-code"],
+            ))
     return items
 
 
@@ -277,11 +276,25 @@ def post_json(url: str, payload: dict) -> None:
     urllib.request.urlopen(req, timeout=20).read()
 
 
-def notify(new: list[Item]) -> None:
-    """Send alerts to any channel configured through environment variables."""
+def notify(new: list[Item], plain: dict[str, dict] | None = None) -> None:
+    """Send alerts to any channel configured through environment variables.
+
+    When plain-English cards exist (see simplify.py), alerts use them instead of the raw text.
+    """
     if not new:
         return
-    lines = [f"{'🔥 ' if 'hot' in it.tags else ''}[{it.source}] {it.title}\n{it.url}" for it in new[:25]]
+    plain = plain or {}
+    # Major updates first, then the order they were found.
+    order = {"major": 0, "useful": 1, "minor": 2}
+    new = sorted(new, key=lambda it: order.get(plain.get(it.uid, {}).get("importance"), 1))
+    lines = []
+    for it in new[:25]:
+        c = plain.get(it.uid)
+        hot = "🔥 " if "hot" in it.tags or (c and c["importance"] == "major") else ""
+        if c:
+            lines.append(f"{hot}{c['plain_title']}\n{c['what_it_means']}\n{it.url}")
+        else:
+            lines.append(f"{hot}[{it.source}] {it.title}\n{it.url}")
     if len(new) > 25:
         lines.append(f"…and {len(new) - 25} more")
     text = f"claude-watch: {len(new)} new update(s)\n\n" + "\n\n".join(lines)
@@ -316,6 +329,7 @@ def main() -> int:
     ap.add_argument("--backfill", action="store_true", help="alert on items even on the first run")
     ap.add_argument("--list", type=int, nargs="?", const=20, help="print the N most recent stored items")
     ap.add_argument("--no-notify", action="store_true")
+    ap.add_argument("--no-simplify", action="store_true", help="don't send new updates to Claude")
     args = ap.parse_args()
 
     con = db()
@@ -350,10 +364,20 @@ def main() -> int:
     if all_new:
         with open(DATA / "new.jsonl", "a") as f:
             for it in all_new:
-                f.write(json.dumps({**it.__dict__, "first_seen": now}, ensure_ascii=False) + "\n")
+                f.write(json.dumps({**it.__dict__, "uid": it.uid, "first_seen": now},
+                                   ensure_ascii=False) + "\n")
     export(con)
+    plain: dict[str, dict] = {}
+    if all_new and os.environ.get("ANTHROPIC_API_KEY") and not args.no_simplify:
+        # Strip every new update down to plain English before alerting.
+        try:
+            import simplify
+            simplify.simplify_pending()
+            plain = simplify.cards_for([it.uid for it in all_new])
+        except Exception as e:
+            print(f"  ! simplify: {type(e).__name__}: {e}", file=sys.stderr)
     if not args.no_notify:
-        notify(all_new)
+        notify(all_new, plain)
     return 1 if failures == len(args.only or SOURCES) else 0
 
 

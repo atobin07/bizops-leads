@@ -22,7 +22,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from watch import DB_PATH, DATA, ROOT, clip, fetch, post_json, strip_tags
+from watch import DB_PATH, DATA, ROOT, Item, clip, fetch, post_json, strip_tags
 
 MODEL = "claude-opus-5-5"
 CONTENT = ROOT / "content"
@@ -50,7 +50,7 @@ def recent_updates(hours: int) -> list[dict]:
     if not path.exists():
         return []
     cutoff = datetime.now(timezone.utc) - timedelta(hours=hours)
-    out = []
+    out = {}
     for line in path.read_text().splitlines():
         try:
             it = json.loads(line)
@@ -58,7 +58,9 @@ def recent_updates(hours: int) -> list[dict]:
         except (ValueError, KeyError):
             continue
         if seen >= cutoff:
-            out.append(it)
+            it.setdefault("uid", Item(it["source"], it["title"], it["url"]).uid)
+            out[it["uid"]] = it
+    out = list(out.values())
     # Hot items first, then official sources before community chatter.
     rank = {"platform": 0, "anthropic": 0, "apps": 1, "code": 1, "sdks": 2, "status": 2, "community": 3}
     out.sort(key=lambda i: ("hot" not in i.get("tags", []), rank.get(i["source"], 4)))
@@ -89,6 +91,48 @@ def mark_covered(topic: str) -> None:
     con.commit()
 
 
+AUDIENCE = {"everyone": "for everyone", "power_user": "for power users",
+            "developer": "for developers", "admin": "for admins"}
+
+
+def render_digest(updates: list[dict], cards: dict[str, dict]) -> str:
+    """Every update, in plain English. Built from the stored cards, so nothing is dropped."""
+    if not updates:
+        return ""
+    groups = {"major": [], "useful": [], "minor": []}
+    raw, words = [], {}
+    for u in updates:
+        c = cards.get(u.get("uid", ""))
+        if not c:
+            raw.append(u)
+            continue
+        groups.get(c["importance"], groups["useful"]).append(c)
+        for j in c["jargon"]:
+            words.setdefault(j["term"].lower(), j)
+    out = [f"## Every update, in plain English ({len(updates)})\n"]
+    for key, label in (("major", "Big news"), ("useful", "Worth knowing"), ("minor", "Small tweaks")):
+        if not groups[key]:
+            continue
+        out.append(f"### {label}\n")
+        for c in groups[key]:
+            line = f"- **{c['plain_title']}** ({AUDIENCE[c['audience']]}). {c['what_it_means']}"
+            if key != "minor":
+                line += f" *Why it matters:* {c['why_it_matters']}"
+                if c["how_to_use"]:
+                    line += f" *Try it:* {c['how_to_use']}"
+            out.append(line + f" [Source]({c['url']})")
+        out.append("")
+    if raw:
+        out.append("### Not simplified yet\n")
+        out += [f"- {u['title']} [Source]({u['url']})" for u in raw]
+        out.append("")
+    if words:
+        out.append("### Words to know\n")
+        out += [f"- **{j['term']}**: {j['meaning']}" for j in sorted(words.values(), key=lambda j: j["term"].lower())]
+        out.append("")
+    return "\n".join(out)
+
+
 def page_context(url: str) -> str:
     """Pull the text of an anthropic.com page so Claude sees the actual announcement."""
     try:
@@ -97,16 +141,21 @@ def page_context(url: str) -> str:
         return ""
 
 
-def build_prompt(updates: list[dict], topic: str | None, brief: str) -> str:
+def build_prompt(updates: list[dict], topic: str | None, brief: str,
+                 cards: dict[str, dict] | None = None) -> str:
+    cards = cards or {}
     today = datetime.now(timezone.utc).strftime("%A, %B %d, %Y")
     parts = [f"Today is {today}.\n\n<creator_brief>\n{brief}\n</creator_brief>\n"]
     if updates:
         parts.append(f"<updates count=\"{len(updates)}\">")
-        for n, u in enumerate(updates[:30], 1):
+        for n, u in enumerate(updates[:150], 1):
+            c = cards.get(u.get("uid", ""))
+            plain = (f"plain_version: {c['plain_title']}. {c['what_it_means']} "
+                     f"(importance: {c['importance']}, audience: {c['audience']})\n") if c else ""
             parts.append(
                 f"<update n=\"{n}\" source=\"{u['source']}\" priority=\"{'high' if 'hot' in u.get('tags', []) else 'normal'}\">\n"
                 f"title: {u['title']}\nurl: {u['url']}\ndate: {u.get('published', '')}\n"
-                f"details: {u.get('summary', '')}\n</update>")
+                f"details: {u.get('summary', '')}\n{plain}</update>")
         parts.append("</updates>")
         # Full text for the top few new pages on anthropic.com (launch posts etc.).
         for u in [u for u in updates if u["source"] == "anthropic"][:3]:
@@ -114,7 +163,9 @@ def build_prompt(updates: list[dict], topic: str | None, brief: str) -> str:
             if text:
                 parts.append(f"<page url=\"{u['url']}\">\n{text}\n</page>")
         parts.append(
-            "\nWrite today's posts. Pick the 1-3 updates that teach the most useful idea, "
+            "\nEvery update above is already listed in plain English in a separate digest, so "
+            "you don't need to mention all of them. Write today's full posts: pick the 1-3 "
+            "updates that teach the most useful idea, "
             "following the brief, and skip the rest. Read the linked docs or help pages before "
             "writing so terms and steps are right. Use community items only to confirm or "
             "explain an official update.")
@@ -173,7 +224,12 @@ def main() -> int:
     if not updates and not topic:
         print("Nothing to write about yet. Run watch.py first.")
         return 0
-    prompt = build_prompt(updates, topic, brief)
+    cards: dict[str, dict] = {}
+    if updates and not args.dry_run:
+        import simplify
+        simplify.simplify_pending()  # make sure every update has its plain-English card
+        cards = simplify.cards_for([u.get("uid", "") for u in updates])
+    prompt = build_prompt(updates, topic, brief, cards)
     kind = f"{len(updates)} update(s)" if updates else f"concept: {topic}"
     print(f"Building today's pack from {kind}")
 
@@ -186,7 +242,8 @@ def main() -> int:
     CONTENT.mkdir(exist_ok=True)
     out = CONTENT / f"{day}.md"
     header = f"# Claude posts for {day}\n\n_Built from {kind}._\n\n"
-    out.write_text(header + pack + "\n")
+    digest = render_digest(updates, cards)
+    out.write_text(header + pack + "\n\n" + digest + "\n")
     if topic and (not updates or "concept post:" in pack.lower()):
         mark_covered(topic)
     print(f"Wrote {out.relative_to(ROOT)}")

@@ -3,6 +3,23 @@
 Watches official Claude / Anthropic sources, alerts you the moment something new
 appears, and turns each day's updates into a ready-to-post content pack.
 
+## Every update, simplified
+
+`simplify.py` sends **every** new update to Claude (Opus 5.5) and stores a plain-English
+card for it: a simple title, what it means, why it matters, the jargon defined, who it's
+for (everyone, power users, developers or admins), how important it is, and how to try
+it. Nothing is skipped, not even small fixes. Claude Code changes are tracked one by
+one, so none get lost inside a version summary.
+
+It runs automatically inside `watch.py` whenever new updates appear and
+`ANTHROPIC_API_KEY` is set, so **alerts arrive already in plain English**, biggest news
+first. Cards are saved in `data/seen.db` and `data/simplified.json`.
+
+```bash
+python3 simplify.py          # simplify anything pending
+python3 simplify.py --show   # read the latest cards
+```
+
 ## Daily content
 
 `daily.py` runs once a day (`.github/workflows/daily-content.yml`, 13:17 UTC). It takes
@@ -10,6 +27,10 @@ every update `watch.py` found in the last 24 hours and has Claude (Opus 5.5, rea
 official docs first) write posts that **explain Claude's technical features (skills,
 connectors and MCP, Claude Code, agents, memory, context) in plain English** for
 non-technical users. Posts are saved to `content/YYYY-MM-DD.md`.
+
+Each day's file ends with **every update in plain English**, grouped into big news,
+worth knowing and small tweaks, plus a "Words to know" glossary. The list is assembled
+straight from the stored cards, so nothing can drop out.
 
 - Claude picks the 1-3 updates that teach the most useful idea. Technical updates are
   translated, not skipped; only version bumps, bug fixes and admin-only items are dropped.
