@@ -1,7 +1,31 @@
 # claude-watch
 
-Watches official Claude / Anthropic sources and alerts you the moment something new
-appears, so you can publish content while the news is fresh.
+Watches official Claude / Anthropic sources, alerts you the moment something new
+appears, and turns each day's updates into a ready-to-post content pack.
+
+## Daily content
+
+`daily.py` runs once a day (`.github/workflows/daily-content.yml`, 13:17 UTC). It takes
+every update `watch.py` found in the last 24 hours, has Claude (Opus 5.5, with web search
+to read the source pages) write a content pack, and saves it to `content/YYYY-MM-DD.md`:
+
+- Today's angle: the lead story and why it matters
+- X thread, LinkedIn post, 45–60s video script, newsletter section, 3 hooks to test
+- Sources
+
+On days with no news it writes a **feature spotlight** on an earlier notable feature it
+hasn't covered yet, so you never miss a day. Edit **`voice.md`** to set your voice,
+audience and formats.
+
+```bash
+pip install anthropic
+export ANTHROPIC_API_KEY=...
+python3 daily.py             # write today's pack
+python3 daily.py --dry-run   # see exactly what gets sent to Claude
+python3 daily.py --hours 72  # cover a longer window (e.g. Monday after a weekend)
+```
+
+Each pack is one Opus 5.5 call plus a few web searches; roughly $0.10–0.50 a day.
 
 ## What it watches
 

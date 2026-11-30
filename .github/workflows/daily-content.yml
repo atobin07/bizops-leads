@@ -1,0 +1,39 @@
+name: daily-content
+
+on:
+  schedule:
+    - cron: "17 13 * * *"   # 13:17 UTC daily (morning in the US). Change to suit your posting time.
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: claude-watch   # never overlap with the watcher's commits
+  cancel-in-progress: false
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install anthropic
+      - name: Catch anything posted since the last check
+        run: python3 watch.py --no-notify
+      - name: Write today's content pack
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python3 daily.py
+      - name: Save
+        run: |
+          git config user.name "claude-watch"
+          git config user.email "claude-watch@users.noreply.github.com"
+          git add content data
+          git diff --cached --quiet || (git commit -m "Daily content pack" && git pull --rebase && git push)
